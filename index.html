@@ -19,59 +19,161 @@
 
   <body>
     <!-- =========================
-         HEADER
-    ========================= -->
-    <header class="header">
-      <div class="header-inner">
-        <!-- ロゴ -->
-        <a href="#top" class="logo"> Hikaru Portfolio </a>
-
-        <!-- ナビゲーション -->
-        <nav class="nav" aria-label="メインナビゲーション">
-          <ul class="nav-list">
-            <li><a href="#top">TOP</a></li>
-            <li><a href="#works">WORKS</a></li>
-            <li><a href="#skills">SKILLS</a></li>
-            <li><a href="#about">ABOUT</a></li>
-            <li><a href="#contact">CONTACT</a></li>
-          </ul>
-        </nav>
-      </div>
-    </header>
-
-    <!-- =========================
          MAIN
     ========================= -->
     <main>
-      <!-- =====================
-     TOP
-===================== -->
-      <section id="top" class="hero">
-        <div class="container">
-          <!-- メインタイトル -->
-          <h1 class="hero-title">
-            WEB CODER<br />
-            PORTFOLIO
-          </h1>
+      <!-- =====================================
+     HEADER / ヘッダー
+===================================== -->
 
-          <!-- キャッチコピー -->
-          <p class="hero-copy">
-            丁寧なコーディングで、<br />
-            分かりやすく、使いやすいWebサイトを。
-          </p>
+      <header class="site-header">
+        <div class="site-header-inner">
+          <!-- ロゴ -->
+          <a href="#top" class="site-logo">
+            <img src="image/leaf.png" alt="" class="site-logo-leaf" />
 
-          <!-- 実務経験 -->
-          <p class="hero-experience">Web制作・CMS運用 実務経験 約1年6か月</p>
-
-          <!-- 使用技術 -->
-          <p class="hero-skills">HTML / CSS / JavaScript / WordPress</p>
-
-          <!-- 制作実績へのリンク -->
-          <a href="#works" class="hero-button">
-            VIEW WORKS
-            <span>― 制作実績を見る</span>
+            <span>Hikaru Portfolio</span>
           </a>
+
+          <!-- スマートフォン用メニューボタン -->
+          <button
+            class="site-menu-toggle"
+            type="button"
+            aria-label="メニューを開く"
+            aria-controls="site-navigation"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <!-- ナビゲーション -->
+          <nav
+            id="site-navigation"
+            class="site-nav"
+            aria-label="メインナビゲーション"
+          >
+            <ul>
+              <li>
+                <a href="#top" class="is-current"> TOP </a>
+              </li>
+
+              <li>
+                <a href="#skills"> SKILLS </a>
+              </li>
+
+              <li>
+                <a href="#about"> ABOUT </a>
+              </li>
+
+              <li>
+                <a href="#works"> WORKS </a>
+              </li>
+
+              <li>
+                <a href="#contact"> CONTACT </a>
+              </li>
+            </ul>
+          </nav>
         </div>
+      </header>
+
+      <!-- =====================================
+     TOP / ファーストビュー
+===================================== -->
+
+      <section id="top" class="top-hero">
+        <!-- 背景画像 -->
+        <div class="top-hero-visual" aria-hidden="true">
+          <img src="image/main_visual.jpg" alt="" />
+        </div>
+
+        <!-- メインコンテンツ -->
+        <div class="top-hero-inner">
+          <div class="top-hero-content">
+            <!-- キャッチコピー -->
+            <p class="top-hero-catch">
+              Webサイトの“つくる・整える・届ける”を<br />
+              丁寧に、分かりやすく。
+            </p>
+
+            <!-- メインタイトル -->
+            <h1 class="top-hero-title">
+              <span class="top-hero-title-accent"> Webコーダー </span>
+
+              <span class="top-hero-title-small"> として、 </span>
+            </h1>
+
+            <!-- サブコピー -->
+            <p class="top-hero-description">
+              使いやすく、伝わるWeb制作を目指しています。
+            </p>
+
+            <!-- 実務経験・CMS運用 -->
+            <div class="top-hero-experience">
+              <!-- 実務経験 -->
+              <div class="top-hero-experience-item">
+                <img
+                  src="image/icon/production.png"
+                  alt=""
+                  class="top-hero-experience-icon"
+                />
+                <div class="top-hero-experience-text">
+                  <p>Web制作・更新・運用の</p>
+
+                  <p>
+                    <strong>実務経験</strong>
+                    <span class="top-hero-highlight"> 1年6か月 </span>
+                  </p>
+                </div>
+              </div>
+
+              <!-- CMS運用 -->
+              <div class="top-hero-experience-item">
+                <img
+                  src="image/icon/cms.png"
+                  alt=""
+                  class="top-hero-experience-icon"
+                />
+                <div class="top-hero-experience-text">
+                  <p>
+                    <strong>CMS運用</strong>
+                  </p>
+
+                  <p class="top-hero-experience-note">
+                    （ページ更新・新規作成）
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- 使用技術 -->
+            <ul class="top-hero-tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>WordPress</li>
+              <li>Photoshop</li>
+            </ul>
+
+            <!-- 制作実績ボタン -->
+            <a href="#works" class="top-hero-button">
+              制作実績を見る
+
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- スクロール案内 -->
+        <a href="#skills" class="top-scroll" aria-label="SKILLSへ移動">
+          <img src="image/mouse.png" alt="" class="top-scroll-icon" />
+
+          <span>SCROLL</span>
+
+          <span class="top-scroll-arrow" aria-hidden="true"> ﹀ </span>
+        </a>
       </section>
       <!-- =====================
      WORKS
@@ -708,5 +810,55 @@
     <footer class="footer">
       <p>&copy; 2026 Hikaru Portfolio</p>
     </footer>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const menuButton = document.querySelector(".site-menu-toggle");
+        const navigation = document.querySelector(".site-nav");
+
+        if (!menuButton || !navigation) return;
+
+        // メニューを閉じる
+        function closeMenu() {
+          menuButton.classList.remove("is-open");
+          navigation.classList.remove("is-open");
+
+          menuButton.setAttribute("aria-expanded", "false");
+          menuButton.setAttribute("aria-label", "メニューを開く");
+        }
+
+        // メニューボタンをクリック
+        menuButton.addEventListener("click", function () {
+          const isOpen = navigation.classList.toggle("is-open");
+
+          menuButton.classList.toggle("is-open", isOpen);
+
+          menuButton.setAttribute("aria-expanded", String(isOpen));
+
+          menuButton.setAttribute(
+            "aria-label",
+            isOpen ? "メニューを閉じる" : "メニューを開く",
+          );
+        });
+
+        // メニューのリンクをクリックしたら閉じる
+        navigation.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", closeMenu);
+        });
+
+        // Escキーでも閉じられるようにする
+        document.addEventListener("keydown", function (event) {
+          if (event.key === "Escape") {
+            closeMenu();
+          }
+        });
+
+        // PC・タブレット表示に戻ったら状態をリセット
+        window.addEventListener("resize", function () {
+          if (window.innerWidth > 600) {
+            closeMenu();
+          }
+        });
+      });
+    </script>
   </body>
 </html>
