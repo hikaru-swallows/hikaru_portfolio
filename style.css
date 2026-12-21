@@ -1,6 +1,45 @@
 /* =====================================
-   全体のレイアウト調整
+   01. DESIGN SYSTEM / 共通設定
 ===================================== */
+
+:root {
+  /* カラー */
+  --color-bg: #ffffff;
+  --color-text: #25364a;
+  --color-accent: #2c8ba0;
+  --color-card-header: #e3eff7;
+  --color-border: #d9e5ef;
+  --color-divider: #e5e7eb;
+  --color-description: #666666;
+
+  /* ラベル */
+  --badge-work-bg: #dceef1;
+  --badge-work-text: #216575;
+
+  --badge-personal-bg: #e8eff7;
+  --badge-personal-text: #25364a;
+
+  --badge-learning-bg: #f0f1f3;
+  --badge-learning-text: #666666;
+
+  /* サイズ */
+  --radius-card: 16px;
+  --gap-card: 24px;
+  --padding-card: 20px;
+
+  /* アイコン */
+  --icon-large: 48px;
+  --icon-small: 24px;
+
+  /* セクション余白 */
+  --section-spacing: 90px;
+}
+
+/* =====================================
+   02. BASE / 全体設定
+===================================== */
+
+/* 横幅の見切れを防止 */
 
 *,
 *::before,
@@ -15,2554 +54,17 @@ body {
   width: 100%;
 }
 
-img {
-  max-width: 100%;
-  height: auto;
-}
-
-/* =====================================
-   DESIGN SYSTEM / 共通設定
-===================================== */
-
-:root {
-  /* カラー */
-  --color-bg: #ffffff;
-  --color-text: #25364a;
-  --color-accent: #2c8ba0;
-  --color-card-header: #e3eff7;
-  --color-border: #d9e5ef;
-  --color-divider: #e5e7eb;
-  --color-description: #666666;
-
-  /* ラベル */
-  --badge-work-bg: #dceef1;
-  --badge-work-text: #216575;
-
-  --badge-personal-bg: #e8eff7;
-  --badge-personal-text: #25364a;
-
-  --badge-learning-bg: #f0f1f3;
-  --badge-learning-text: #666666;
-
-  /* サイズ */
-  --radius-card: 16px;
-  --gap-card: 24px;
-  --padding-card: 20px;
-
-  /* アイコン */
-  --icon-large: 48px;
-  --icon-small: 24px;
-
-  /* セクション余白 */
-  --section-spacing: 90px;
-}
-
-/* =====================================
-   全体設定
-===================================== */
-
-/* =====================================
-   DESIGN SYSTEM / 共通設定
-===================================== */
-
-:root {
-  /* カラー */
-  --color-bg: #ffffff;
-  --color-text: #25364a;
-  --color-accent: #2c8ba0;
-  --color-card-header: #e3eff7;
-  --color-border: #d9e5ef;
-  --color-divider: #e5e7eb;
-  --color-description: #666666;
-
-  /* ラベル */
-  --badge-work-bg: #dceef1;
-  --badge-work-text: #216575;
-
-  --badge-personal-bg: #e8eff7;
-  --badge-personal-text: #25364a;
-
-  --badge-learning-bg: #f0f1f3;
-  --badge-learning-text: #666666;
-
-  /* サイズ */
-  --radius-card: 16px;
-  --gap-card: 24px;
-  --padding-card: 20px;
-
-  /* アイコン */
-  --icon-large: 48px;
-  --icon-small: 24px;
-
-  /* セクション余白 */
-  --section-spacing: 90px;
-}
-
-/* =====================================
-   全体設定
-===================================== */
-
 body {
   background-color: var(--color-bg);
   color: var(--color-text);
 }
 
-/* =====================================
-   TOP / ファーストビュー
-===================================== */
-
-.hero {
-  min-height: 85vh;
-  min-height: 85svh;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  padding: 70px 20px;
-
-  background-color: var(--color-bg);
-  text-align: center;
-}
-
-/* メインタイトル */
-
-.hero-title {
-  margin-bottom: 30px;
-
-  color: var(--color-text);
-
-  font-size: clamp(36px, 6vw, 72px);
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: 0.08em;
-}
-
-/* キャッチコピー */
-
-.hero-copy {
-  margin-bottom: 30px;
-
-  color: var(--color-text);
-
-  font-size: clamp(16px, 2vw, 20px);
-  font-weight: 500;
-  line-height: 2;
-}
-
-/* 実務経験 */
-
-.hero-experience {
-  margin-bottom: 12px;
-
-  color: var(--color-text);
-
-  font-size: 15px;
-  font-weight: 500;
-}
-
-/* 使用技術 */
-
-.hero-skills {
-  margin-bottom: 40px;
-
-  color: #526578;
-  font-size: 14px;
-}
-
-/* 制作実績ボタン */
-
-.hero-button {
-  display: inline-block;
-
-  padding: 15px 35px;
-
-  background-color: var(--color-accent);
-  color: #ffffff;
-
-  border-radius: 4px;
-
-  font-size: 14px;
-  font-weight: 700;
-
-  transition: background-color 0.3s;
-}
-
-.hero-button span {
-  margin-left: 10px;
-
-  font-size: 12px;
-  font-weight: 400;
-}
-
-.hero-button:hover {
-  background-color: #226d7e;
-}
-
-/* =====================================
-   SKILLS / ABOUT 共通
-===================================== */
-
-.portfolio-skills,
-.portfolio-about {
-  padding: var(--section-spacing) 0;
-
-  background-color: var(--color-bg);
-  color: var(--color-text);
-}
-
-.portfolio-about {
-  border-top: 1px solid var(--color-border);
-}
-
-/* セクション見出し */
-
-.portfolio-heading {
-  margin-bottom: 45px;
-  text-align: center;
-}
-
-.portfolio-heading h2 {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 25px;
-
-  margin-bottom: 5px;
-
-  color: var(--color-text);
-
-  font-size: 44px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  line-height: 1.3;
-}
-
-/* 見出し左右の装飾 */
-
-.portfolio-heading h2::before,
-.portfolio-heading h2::after {
-  content: "";
-
-  display: block;
-
-  width: 8px;
-  height: 45px;
-
-  border: 3px solid var(--color-accent);
-  border-radius: 3px;
-
-  transform: skewX(-40deg);
-}
-
-.portfolio-heading p {
-  color: var(--color-text);
-
-  font-size: 17px;
-  font-weight: 600;
-}
-
-/* =====================================
-   SKILLS / カードレイアウト
-===================================== */
-
-/* PCでは3列 */
-
-.portfolio-skill-grid {
-  display: grid;
-
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--gap-card);
-
-  align-items: stretch;
-}
-
-/* カード全体 */
-
-.portfolio-skill-box {
-  width: 100%;
-  min-width: 0;
-
-  overflow: hidden;
-
-  background-color: var(--color-bg);
-
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-card);
-}
-
-/* =====================================
-   SKILLS / カード見出し
-===================================== */
-
-.portfolio-skill-header {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-
-  min-height: 110px;
-  padding: var(--padding-card);
-
-  background-color: var(--color-card-header);
-}
-
-/* カテゴリーアイコン */
-
-.portfolio-category-image {
-  width: var(--icon-large);
-  height: var(--icon-large);
-
-  object-fit: contain;
-  flex-shrink: 0;
-}
-
-/* カテゴリー名 */
-
-.portfolio-skill-header h3 {
-  margin: 0;
-
-  color: var(--color-text);
-
-  font-size: 24px;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  line-height: 1.4;
-}
-
-/* 日本語カテゴリー名 */
-
-.portfolio-skill-header p {
-  margin: 0;
-
-  color: var(--color-text);
-
-  font-size: 14px;
-  font-weight: 600;
-  line-height: 1.5;
-}
-
-/* =====================================
-   SKILLS / スキル一覧
-===================================== */
-
-.portfolio-skill-items {
-  margin: 0;
-  padding: 8px 24px;
-
-  list-style: none;
-}
-
-/*
-   PCの配置
-
-   1行目：
-   アイコン / スキル名 / 経験ラベル
-
-   2行目：
-   説明文
-*/
-
-.portfolio-skill-items li.portfolio-skill-item {
-  display: grid;
-
-  grid-template-columns:
-    24px
-    minmax(0, 1fr)
-    auto;
-
-  grid-template-rows: auto auto;
-
-  column-gap: 12px;
-  row-gap: 4px;
-
-  align-items: center;
-
-  padding: 12px 0;
-
-  border-bottom: 1px solid var(--color-divider);
-}
-
-/* 最後の区切り線を非表示 */
-
-.portfolio-skill-items li.portfolio-skill-item:last-child {
-  border-bottom: none;
-}
-
-/* 内側の要素をGridに配置 */
-
-.portfolio-skill-info,
-.portfolio-skill-top {
-  display: contents;
-}
-
-/* スキルアイコン */
-
-.portfolio-skill-items img.portfolio-skill-icon {
-  grid-column: 1;
-  grid-row: 1;
-
-  width: var(--icon-small);
-  height: var(--icon-small);
-
-  margin: 0;
-
-  align-self: center;
-
-  object-fit: contain;
-}
-
-/* スキル名 */
-
-.portfolio-skill-top h4 {
-  grid-column: 2;
-  grid-row: 1;
-
-  margin: 0;
-
-  color: var(--color-text);
-
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 1.5;
-
-  overflow-wrap: anywhere;
-}
-
-/* 補足説明 */
-
-.portfolio-skill-info p {
-  grid-column: 2 / 4;
-  grid-row: 2;
-
-  margin: 0;
-
-  color: var(--color-description);
-
-  font-size: 14px;
-  font-weight: 400;
-  line-height: 1.6;
-
-  overflow-wrap: anywhere;
-}
-
-/* =====================================
-   SKILLS / 経験ラベル
-===================================== */
-
-/* ラベル共通 */
-
-.portfolio-skill-top .portfolio-badge {
-  grid-column: 3;
-  grid-row: 1;
-
-  justify-self: end;
-  align-self: center;
-
-  display: inline-block;
-
-  min-width: 0;
-  margin: 0;
-  padding: 5px 12px;
-
-  border-radius: 999px;
-
-  font-size: 12px;
-  font-weight: 600;
-  line-height: 1.5;
-
-  text-align: center;
-  white-space: nowrap;
-}
-
-/* 実務経験 */
-
-.portfolio-skill-top .badge-work {
-  background-color: var(--badge-work-bg);
-  color: var(--badge-work-text);
-}
-
-/* 自主制作・個人運用・個人活動 */
-
-.portfolio-skill-top .badge-personal,
-.portfolio-skill-top .badge-activity {
-  background-color: var(--badge-personal-bg);
-  color: var(--badge-personal-text);
-}
-
-/* 学習中 */
-
-.portfolio-skill-top .badge-learning {
-  background-color: var(--badge-learning-bg);
-  color: var(--badge-learning-text);
-}
-
-/* =====================================
-   SKILLS / GitHubアイコン
-===================================== */
-
-.portfolio-skill-items img.github-icon {
-  width: var(--icon-small);
-  height: var(--icon-small);
-
-  background-color: transparent;
-  border-radius: 50%;
-
-  filter: invert(1);
-  opacity: 1;
-}
-
-/* =====================================
-   ABOUT / 全体レイアウト
-===================================== */
-
-.portfolio-about-layout {
-  display: grid;
-
-  grid-template-columns: 30% minmax(0, 1fr);
-
-  align-items: center;
-  gap: 45px;
-}
-
-/* 写真エリア */
-
-.portfolio-about-photo {
-  width: 100%;
-  min-width: 0;
-}
-
-/* ABOUT写真 */
-
-.portfolio-about-image,
-.about-image {
-  display: block;
-
-  width: 100%;
-  max-width: 350px;
+img {
+  max-width: 100%;
   height: auto;
-
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-
-  border-radius: 45% 55% 35% 65% / 50% 35% 65% 50%;
-}
-
-/* 右側コンテンツ */
-
-.portfolio-about-content {
-  min-width: 0;
-}
-
-/* =====================================
-   ABOUT / 経験カード
-===================================== */
-
-.portfolio-experience-grid {
-  display: grid;
-
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-
-  gap: var(--gap-card);
-  margin-bottom: 30px;
-}
-
-/* 経験カード */
-
-.portfolio-experience-card {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 25px;
-
-  padding: 20px;
-
-  background-color: #f8fbfd;
-
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-card);
-}
-
-/* 経験カードアイコン */
-
-.portfolio-experience-image {
-  width: var(--icon-large);
-  height: var(--icon-large);
-
-  object-fit: contain;
-  flex-shrink: 0;
-}
-
-/* 経験カード見出し */
-
-.portfolio-experience-card h3 {
-  margin-bottom: 10px;
-
-  color: var(--color-text);
-
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 1.5;
-}
-
-/* 経験年数 */
-
-.portfolio-experience-number {
-  display: inline-block;
-
-  color: var(--color-text);
-
-  border-bottom: 6px solid var(--color-accent);
-
-  font-size: 42px;
-  font-weight: 700;
-  line-height: 1.2;
-}
-
-.portfolio-experience-number span {
-  font-size: 20px;
-}
-
-/* =====================================
-   ABOUT / 自己紹介文
-===================================== */
-
-.portfolio-about-text {
-  color: var(--color-text);
-
-  font-size: 15px;
-  line-height: 2;
-}
-
-.portfolio-about-text p {
-  margin-bottom: 12px;
-}
-
-/* =====================================
-   レスポンシブ / 1100px以下
-===================================== */
-
-@media screen and (max-width: 1100px) {
-  /* SKILLSを1列に変更 */
-
-  .portfolio-skill-grid {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-
-  .portfolio-skill-box {
-    max-width: 850px;
-    margin: 0 auto;
-  }
-
-  /* カード見出し */
-
-  .portfolio-skill-header {
-    min-height: 90px;
-    padding: 18px 24px;
-  }
-
-  /* カード内部 */
-
-  .portfolio-skill-items {
-    padding: 10px 24px;
-  }
-
-  .portfolio-skill-items li.portfolio-skill-item {
-    padding: 16px 0;
-    gap: 16px;
-  }
-
-  /* ABOUT */
-
-  .portfolio-about-layout {
-    grid-template-columns: 1fr;
-  }
-
-  .portfolio-about-photo {
-    max-width: 450px;
-    margin: 0 auto;
-  }
-
-  .portfolio-about-image,
-  .about-image {
-    margin: 0 auto;
-  }
-
-  .portfolio-experience-image {
-    width: 55px;
-    height: 55px;
-  }
-}
-
-/* =====================================
-   タブレット / 601px〜1100px
-===================================== */
-
-@media screen and (min-width: 601px) and (max-width: 1100px) {
-  /*
-       アイコン・名前・説明・ラベルを横並び
-    */
-
-  .portfolio-skill-items li.portfolio-skill-item {
-    grid-template-columns:
-      28px
-      minmax(110px, auto)
-      minmax(0, 1fr)
-      auto;
-
-    grid-template-rows: auto;
-
-    align-items: center;
-    column-gap: 16px;
-  }
-
-  /* アイコン */
-
-  .portfolio-skill-items img.portfolio-skill-icon {
-    grid-column: 1;
-    grid-row: 1;
-
-    width: 28px;
-    height: 28px;
-  }
-
-  /* スキル名 */
-
-  .portfolio-skill-top h4 {
-    grid-column: 2;
-    grid-row: 1;
-
-    font-size: 18px;
-  }
-
-  /* 補足説明 */
-
-  .portfolio-skill-info p {
-    grid-column: 3;
-    grid-row: 1;
-
-    font-size: 14px;
-  }
-
-  /* ラベル */
-
-  .portfolio-skill-top .portfolio-badge {
-    grid-column: 4;
-    grid-row: 1;
-
-    min-width: 120px;
-  }
-
-  /* GitHub */
-
-  .portfolio-skill-items img.github-icon {
-    width: 28px;
-    height: 28px;
-  }
-}
-
-/* =====================================
-   レスポンシブ / 768px以下
-===================================== */
-
-@media screen and (max-width: 768px) {
-  :root {
-    --section-spacing: 70px;
-    --gap-card: 20px;
-  }
-
-  /* TOP */
-
-  .hero {
-    min-height: 75svh;
-    padding: 60px 15px;
-  }
-
-  .hero-title {
-    margin-bottom: 25px;
-    font-size: clamp(30px, 8vw, 48px);
-  }
-
-  .hero-copy {
-    font-size: 14px;
-    line-height: 1.9;
-  }
-
-  .hero-experience {
-    font-size: 13px;
-  }
-
-  .hero-skills {
-    font-size: 12px;
-    line-height: 1.8;
-  }
-
-  .hero-button {
-    padding: 12px 25px;
-  }
-
-  /* セクション見出し */
-
-  .portfolio-heading h2 {
-    font-size: 32px;
-    gap: 18px;
-  }
-
-  .portfolio-heading h2::before,
-  .portfolio-heading h2::after {
-    width: 6px;
-    height: 32px;
-  }
-
-  .portfolio-heading p {
-    font-size: 14px;
-  }
-
-  /* ABOUT */
-
-  .portfolio-about-layout {
-    gap: 30px;
-  }
-
-  .portfolio-about-image,
-  .about-image {
-    max-width: 320px;
-  }
-
-  .portfolio-experience-grid {
-    grid-template-columns: 1fr;
-    gap: 15px;
-  }
-
-  .portfolio-experience-card {
-    justify-content: flex-start;
-  }
-
-  .portfolio-about-text {
-    font-size: 14px;
-  }
-}
-
-/* =====================================
-   スマートフォン / 600px以下
-===================================== */
-
-@media screen and (max-width: 600px) {
-  /* セクション余白 */
-
-  .portfolio-skills {
-    padding: 60px 0;
-  }
-
-  /* 見出し */
-
-  .portfolio-heading {
-    margin-bottom: 30px;
-  }
-
-  .portfolio-heading h2 {
-    font-size: 30px;
-  }
-
-  .portfolio-heading p {
-    font-size: 13px;
-  }
-
-  /* カード */
-
-  .portfolio-skill-grid {
-    gap: 20px;
-  }
-
-  .portfolio-skill-header {
-    min-height: 80px;
-    padding: 15px 18px;
-    gap: 16px;
-  }
-
-  .portfolio-category-image {
-    width: 44px;
-    height: 44px;
-  }
-
-  .portfolio-skill-header h3 {
-    font-size: 22px;
-  }
-
-  .portfolio-skill-header p {
-    font-size: 13px;
-  }
-
-  /* カード内部 */
-
-  .portfolio-skill-items {
-    padding: 8px 16px;
-  }
-
-  /* スマホの3列配置 */
-
-  .portfolio-skill-items li.portfolio-skill-item {
-    grid-template-columns:
-      24px
-      minmax(0, 1fr)
-      auto;
-
-    grid-template-rows: auto auto;
-
-    column-gap: 12px;
-    row-gap: 4px;
-
-    padding: 14px 0;
-  }
-
-  /* アイコン */
-
-  .portfolio-skill-items img.portfolio-skill-icon {
-    grid-column: 1;
-    grid-row: 1;
-
-    width: 24px;
-    height: 24px;
-  }
-
-  /* スキル名 */
-
-  .portfolio-skill-top h4 {
-    grid-column: 2;
-    grid-row: 1;
-
-    font-size: 16px;
-    line-height: 1.4;
-  }
-
-  /* 補足説明 */
-
-  .portfolio-skill-info p {
-    grid-column: 2 / 4;
-    grid-row: 2;
-
-    font-size: 12px;
-    line-height: 1.6;
-  }
-
-  /* ラベル */
-
-  .portfolio-skill-top .portfolio-badge {
-    grid-column: 3;
-    grid-row: 1;
-
-    min-width: 75px;
-    padding: 5px 8px;
-
-    font-size: 10px;
-  }
-}
-
-/* =====================================
-   小さいスマートフォン / 380px以下
-===================================== */
-
-@media screen and (max-width: 380px) {
-  .portfolio-skill-items {
-    padding: 8px 12px;
-  }
-
-  .portfolio-skill-items li.portfolio-skill-item {
-    column-gap: 8px;
-  }
-
-  .portfolio-skill-top h4 {
-    font-size: 14px;
-  }
-
-  .portfolio-skill-info p {
-    font-size: 12px;
-  }
-
-  .portfolio-skill-top .portfolio-badge {
-    min-width: 0;
-
-    padding: 4px 6px;
-
-    font-size: 10px;
-    white-space: normal;
-  }
-}
-
-/* =====================================
-   WORKS / セクション
-===================================== */
-
-.portfolio-works {
-  padding: var(--section-spacing) 0;
-
-  background-color: #ffffff;
-  color: var(--color-text);
-}
-
-/* =====================================
-   WORKS / カード一覧
-===================================== */
-
-.portfolio-works-grid {
-  display: grid;
-
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-
-  gap: 24px;
-  align-items: stretch;
-}
-
-/* カード全体 */
-
-.portfolio-work-card {
-  display: flex;
-  flex-direction: column;
-
-  min-width: 0;
-
-  background-color: #ffffff;
-
-  border: 1px solid #d9e5ef;
-  border-radius: 16px;
-
-  overflow: hidden;
-}
-
-/* =====================================
-   WORKS / 制作画像
-===================================== */
-
-.portfolio-work-image {
-  padding: 20px 20px 0;
-}
-
-.portfolio-work-image img {
-  display: block;
-
-  width: 100%;
-  height: auto;
-
-  aspect-ratio: 4 / 3;
-  object-fit: contain;
-
-  margin: 0 auto;
-
-  border-radius: 12px;
-}
-
-/* =====================================
-   WORKS / 制作情報
-===================================== */
-
-.portfolio-work-content {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-
-  padding: 24px;
-}
-
-/* 制作タイトル */
-
-.portfolio-work-title {
-  margin-bottom: 12px;
-
-  color: #25364a;
-
-  font-size: 25px;
-  font-weight: 700;
-  line-height: 1.5;
-}
-
-/* 自主制作ラベル */
-
-.portfolio-work-category {
-  display: inline-block;
-  align-self: flex-start;
-
-  margin-bottom: 16px;
-  padding: 5px 14px;
-
-  background-color: #dceef1;
-  color: #216575;
-
-  border-radius: 999px;
-
-  font-size: 13px;
-  font-weight: 700;
-}
-
-/* =====================================
-   WORKS / 使用技術
-===================================== */
-
-.portfolio-work-tags {
-  display: flex;
-  flex-wrap: wrap;
-
-  gap: 8px;
-
-  margin: 0 0 20px;
-  padding: 0;
-
-  list-style: none;
-}
-
-.portfolio-work-tags li {
-  padding: 5px 14px;
-
-  background-color: #e8eff7;
-  color: #25364a;
-
-  border-radius: 999px;
-
-  font-size: 13px;
-  font-weight: 600;
-}
-
-/* =====================================
-   WORKS / 制作詳細
-===================================== */
-
-.portfolio-work-details {
-  padding-top: 20px;
-
-  border-top: 1px solid #e5e7eb;
-}
-
-/* 詳細項目 */
-
-.portfolio-work-detail {
-  margin-bottom: 22px;
-}
-
-/* 見出し */
-
-.portfolio-work-detail-heading {
-  display: flex;
-  align-items: center;
-
-  gap: 12px;
-  margin-bottom: 6px;
-}
-
-/* 見出しアイコン */
-
-.work-detail-icon {
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-
-  width: 24px;
-  height: 24px;
-
-  color: #2c8ba0;
-
-  font-size: 24px;
-  font-weight: 700;
-}
-
-/* 詳細のタイトル */
-
-.portfolio-work-detail-heading h4 {
-  color: #25364a;
-
-  font-size: 16px;
-  font-weight: 700;
-}
-
-/* 詳細本文 */
-
-.portfolio-work-detail p {
-  margin-left: 36px;
-
-  color: #333333;
-
-  font-size: 14px;
-  line-height: 1.8;
-}
-
-/* 工夫したポイント */
-
-.portfolio-work-points {
-  margin: 0 0 0 36px;
-  padding-left: 18px;
-
-  color: #333333;
-
-  font-size: 14px;
-  line-height: 1.8;
-}
-
-.portfolio-work-points li {
-  list-style: disc;
-}
-
-/* =====================================
-   WORKS / リンクボタン
-===================================== */
-
-.portfolio-work-links {
-  display: flex;
-  gap: 12px;
-
-  margin-top: auto;
-  padding-top: 20px;
-}
-
-/* ボタン共通 */
-
-.portfolio-work-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-
-  flex: 1;
-  min-width: 0;
-  min-height: 48px;
-
-  padding: 12px 14px;
-
-  border-radius: 999px;
-
-  font-size: 14px;
-  font-weight: 700;
-  text-align: center;
-  line-height: 1.4;
-
-  transition:
-    background-color 0.3s,
-    color 0.3s;
-}
-
-/* サイトを見る */
-
-.portfolio-work-button.primary {
-  background-color: #2c8ba0;
-  color: #ffffff;
-  border: 1px solid #2c8ba0;
-}
-
-a.portfolio-work-button.primary:hover {
-  background-color: #216575;
-}
-
-/* ソースコード */
-
-.portfolio-work-button.secondary {
-  background-color: #ffffff;
-  color: #25364a;
-
-  border: 1px solid #25364a;
-}
-
-a.portfolio-work-button.secondary:hover {
-  background-color: #e8eff7;
-}
-
-/* 公開準備中 */
-
-.portfolio-work-button.is-pending {
-  opacity: 0.6;
-  cursor: default;
-}
-
-/* =====================================
-   WORKS / GitHubアイコン
-===================================== */
-
-.work-github-icon {
-  display: block;
-
-  width: 22px;
-  height: 22px;
-
-  margin-right: 8px;
-
-  object-fit: contain;
-  flex-shrink: 0;
-
-  background-color: transparent;
-  border-radius: 50%;
-
-  filter: invert(1);
-  opacity: 1;
-}
-
-/* =====================================
-   TOP / ファーストビュー
-===================================== */
-
-.hero {
-  min-height: 85vh;
-  min-height: 85svh;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  padding: 70px 20px;
-
-  background-color: var(--color-bg);
-  text-align: center;
-}
-
-/* メインタイトル */
-
-.hero-title {
-  margin-bottom: 30px;
-
-  color: var(--color-text);
-
-  font-size: clamp(36px, 6vw, 72px);
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: 0.08em;
-}
-
-/* キャッチコピー */
-
-.hero-copy {
-  margin-bottom: 30px;
-
-  color: var(--color-text);
-
-  font-size: clamp(16px, 2vw, 20px);
-  font-weight: 500;
-  line-height: 2;
-}
-
-/* 実務経験 */
-
-.hero-experience {
-  margin-bottom: 12px;
-
-  color: var(--color-text);
-
-  font-size: 15px;
-  font-weight: 500;
-}
-
-/* 使用技術 */
-
-.hero-skills {
-  margin-bottom: 40px;
-
-  color: #526578;
-  font-size: 14px;
-}
-
-/* 制作実績ボタン */
-
-.hero-button {
-  display: inline-block;
-
-  padding: 15px 35px;
-
-  background-color: var(--color-accent);
-  color: #ffffff;
-
-  border-radius: 4px;
-
-  font-size: 14px;
-  font-weight: 700;
-
-  transition: background-color 0.3s;
-}
-
-.hero-button span {
-  margin-left: 10px;
-
-  font-size: 12px;
-  font-weight: 400;
-}
-
-.hero-button:hover {
-  background-color: #226d7e;
-}
-
-/* =====================================
-   SKILLS / ABOUT 共通
-===================================== */
-
-.portfolio-skills,
-.portfolio-about {
-  padding: var(--section-spacing) 0;
-
-  background-color: var(--color-bg);
-  color: var(--color-text);
-}
-
-.portfolio-about {
-  border-top: 1px solid var(--color-border);
-}
-
-/* セクション見出し */
-
-.portfolio-heading {
-  margin-bottom: 45px;
-  text-align: center;
-}
-
-.portfolio-heading h2 {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 25px;
-
-  margin-bottom: 5px;
-
-  color: var(--color-text);
-
-  font-size: 44px;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  line-height: 1.3;
-}
-
-/* 見出し左右の装飾 */
-
-.portfolio-heading h2::before,
-.portfolio-heading h2::after {
-  content: "";
-
-  display: block;
-
-  width: 8px;
-  height: 45px;
-
-  border: 3px solid var(--color-accent);
-  border-radius: 3px;
-
-  transform: skewX(-40deg);
-}
-
-.portfolio-heading p {
-  color: var(--color-text);
-
-  font-size: 17px;
-  font-weight: 600;
-}
-
-/* =====================================
-   SKILLS / カードレイアウト
-===================================== */
-
-/* PCでは3列 */
-
-.portfolio-skill-grid {
-  display: grid;
-
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: var(--gap-card);
-
-  align-items: stretch;
-}
-
-/* カード全体 */
-
-.portfolio-skill-box {
-  width: 100%;
-  min-width: 0;
-
-  overflow: hidden;
-
-  background-color: var(--color-bg);
-
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-card);
-}
-
-/* =====================================
-   SKILLS / カード見出し
-===================================== */
-
-.portfolio-skill-header {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-
-  min-height: 110px;
-  padding: var(--padding-card);
-
-  background-color: var(--color-card-header);
-}
-
-/* カテゴリーアイコン */
-
-.portfolio-category-image {
-  width: var(--icon-large);
-  height: var(--icon-large);
-
-  object-fit: contain;
-  flex-shrink: 0;
-}
-
-/* カテゴリー名 */
-
-.portfolio-skill-header h3 {
-  margin: 0;
-
-  color: var(--color-text);
-
-  font-size: 24px;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  line-height: 1.4;
-}
-
-/* 日本語カテゴリー名 */
-
-.portfolio-skill-header p {
-  margin: 0;
-
-  color: var(--color-text);
-
-  font-size: 14px;
-  font-weight: 600;
-  line-height: 1.5;
-}
-
-/* =====================================
-   SKILLS / スキル一覧
-===================================== */
-
-.portfolio-skill-items {
-  margin: 0;
-  padding: 8px 24px;
-
-  list-style: none;
-}
-
-/*
-   PCの配置
-
-   1行目：
-   アイコン / スキル名 / 経験ラベル
-
-   2行目：
-   説明文
-*/
-
-.portfolio-skill-items li.portfolio-skill-item {
-  display: grid;
-
-  grid-template-columns:
-    24px
-    minmax(0, 1fr)
-    auto;
-
-  grid-template-rows: auto auto;
-
-  column-gap: 12px;
-  row-gap: 4px;
-
-  align-items: center;
-
-  padding: 12px 0;
-
-  border-bottom: 1px solid var(--color-divider);
-}
-
-/* 最後の区切り線を非表示 */
-
-.portfolio-skill-items li.portfolio-skill-item:last-child {
-  border-bottom: none;
-}
-
-/* 内側の要素をGridに配置 */
-
-.portfolio-skill-info,
-.portfolio-skill-top {
-  display: contents;
-}
-
-/* スキルアイコン */
-
-.portfolio-skill-items img.portfolio-skill-icon {
-  grid-column: 1;
-  grid-row: 1;
-
-  width: var(--icon-small);
-  height: var(--icon-small);
-
-  margin: 0;
-
-  align-self: center;
-
-  object-fit: contain;
-}
-
-/* スキル名 */
-
-.portfolio-skill-top h4 {
-  grid-column: 2;
-  grid-row: 1;
-
-  margin: 0;
-
-  color: var(--color-text);
-
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 1.5;
-
-  overflow-wrap: anywhere;
-}
-
-/* 補足説明 */
-
-.portfolio-skill-info p {
-  grid-column: 2 / 4;
-  grid-row: 2;
-
-  margin: 0;
-
-  color: var(--color-description);
-
-  font-size: 14px;
-  font-weight: 400;
-  line-height: 1.6;
-
-  overflow-wrap: anywhere;
-}
-
-/* =====================================
-   SKILLS / 経験ラベル
-===================================== */
-
-/* ラベル共通 */
-
-.portfolio-skill-top .portfolio-badge {
-  grid-column: 3;
-  grid-row: 1;
-
-  justify-self: end;
-  align-self: center;
-
-  display: inline-block;
-
-  min-width: 0;
-  margin: 0;
-  padding: 5px 12px;
-
-  border-radius: 999px;
-
-  font-size: 12px;
-  font-weight: 600;
-  line-height: 1.5;
-
-  text-align: center;
-  white-space: nowrap;
-}
-
-/* 実務経験 */
-
-.portfolio-skill-top .badge-work {
-  background-color: var(--badge-work-bg);
-  color: var(--badge-work-text);
-}
-
-/* 自主制作・個人運用・個人活動 */
-
-.portfolio-skill-top .badge-personal,
-.portfolio-skill-top .badge-activity {
-  background-color: var(--badge-personal-bg);
-  color: var(--badge-personal-text);
-}
-
-/* 学習中 */
-
-.portfolio-skill-top .badge-learning {
-  background-color: var(--badge-learning-bg);
-  color: var(--badge-learning-text);
-}
-
-/* =====================================
-   SKILLS / GitHubアイコン
-===================================== */
-
-.portfolio-skill-items img.github-icon {
-  width: var(--icon-small);
-  height: var(--icon-small);
-
-  background-color: transparent;
-  border-radius: 50%;
-
-  filter: invert(1);
-  opacity: 1;
-}
-
-/* =====================================
-   ABOUT / 全体レイアウト
-===================================== */
-
-.portfolio-about-layout {
-  display: grid;
-
-  grid-template-columns: 30% minmax(0, 1fr);
-
-  align-items: center;
-  gap: 45px;
-}
-
-/* 写真エリア */
-
-.portfolio-about-photo {
-  width: 100%;
-  min-width: 0;
-}
-
-/* ABOUT写真 */
-
-.portfolio-about-image,
-.about-image {
-  display: block;
-
-  width: 100%;
-  max-width: 350px;
-  height: auto;
-
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-
-  border-radius: 45% 55% 35% 65% / 50% 35% 65% 50%;
-}
-
-/* 右側コンテンツ */
-
-.portfolio-about-content {
-  min-width: 0;
-}
-
-/* =====================================
-   ABOUT / 経験カード
-===================================== */
-
-.portfolio-experience-grid {
-  display: grid;
-
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-
-  gap: var(--gap-card);
-  margin-bottom: 30px;
-}
-
-/* 経験カード */
-
-.portfolio-experience-card {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 25px;
-
-  padding: 20px;
-
-  background-color: #f8fbfd;
-
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-card);
-}
-
-/* 経験カードアイコン */
-
-.portfolio-experience-image {
-  width: var(--icon-large);
-  height: var(--icon-large);
-
-  object-fit: contain;
-  flex-shrink: 0;
 }
 
-/* 経験カード見出し */
-
-.portfolio-experience-card h3 {
-  margin-bottom: 10px;
-
-  color: var(--color-text);
-
-  font-size: 16px;
-  font-weight: 700;
-  line-height: 1.5;
-}
-
-/* 経験年数 */
-
-.portfolio-experience-number {
-  display: inline-block;
-
-  color: var(--color-text);
-
-  border-bottom: 6px solid var(--color-accent);
-
-  font-size: 42px;
-  font-weight: 700;
-  line-height: 1.2;
-}
-
-.portfolio-experience-number span {
-  font-size: 20px;
-}
-
-/* =====================================
-   ABOUT / 自己紹介文
-===================================== */
-
-.portfolio-about-text {
-  color: var(--color-text);
-
-  font-size: 15px;
-  line-height: 2;
-}
-
-.portfolio-about-text p {
-  margin-bottom: 12px;
-}
-
-/* =====================================
-   レスポンシブ / 1100px以下
-===================================== */
-
-@media screen and (max-width: 1100px) {
-  /* SKILLSを1列に変更 */
-
-  .portfolio-skill-grid {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-
-  .portfolio-skill-box {
-    max-width: 850px;
-    margin: 0 auto;
-  }
-
-  /* カード見出し */
-
-  .portfolio-skill-header {
-    min-height: 90px;
-    padding: 18px 24px;
-  }
-
-  /* カード内部 */
-
-  .portfolio-skill-items {
-    padding: 10px 24px;
-  }
-
-  .portfolio-skill-items li.portfolio-skill-item {
-    padding: 16px 0;
-    gap: 16px;
-  }
-
-  /* ABOUT */
-
-  .portfolio-about-layout {
-    grid-template-columns: 1fr;
-  }
-
-  .portfolio-about-photo {
-    max-width: 450px;
-    margin: 0 auto;
-  }
-
-  .portfolio-about-image,
-  .about-image {
-    margin: 0 auto;
-  }
-
-  .portfolio-experience-image {
-    width: 55px;
-    height: 55px;
-  }
-}
-
-/* =====================================
-   タブレット / 601px〜1100px
-===================================== */
-
-@media screen and (min-width: 601px) and (max-width: 1100px) {
-  /*
-       アイコン・名前・説明・ラベルを横並び
-    */
-
-  .portfolio-skill-items li.portfolio-skill-item {
-    grid-template-columns:
-      28px
-      minmax(110px, auto)
-      minmax(0, 1fr)
-      auto;
-
-    grid-template-rows: auto;
-
-    align-items: center;
-    column-gap: 16px;
-  }
-
-  /* アイコン */
-
-  .portfolio-skill-items img.portfolio-skill-icon {
-    grid-column: 1;
-    grid-row: 1;
-
-    width: 28px;
-    height: 28px;
-  }
-
-  /* スキル名 */
-
-  .portfolio-skill-top h4 {
-    grid-column: 2;
-    grid-row: 1;
-
-    font-size: 18px;
-  }
-
-  /* 補足説明 */
-
-  .portfolio-skill-info p {
-    grid-column: 3;
-    grid-row: 1;
-
-    font-size: 14px;
-  }
-
-  /* ラベル */
-
-  .portfolio-skill-top .portfolio-badge {
-    grid-column: 4;
-    grid-row: 1;
-
-    min-width: 120px;
-  }
-
-  /* GitHub */
-
-  .portfolio-skill-items img.github-icon {
-    width: 28px;
-    height: 28px;
-  }
-}
-
-/* =====================================
-   レスポンシブ / 768px以下
-===================================== */
-
-@media screen and (max-width: 768px) {
-  :root {
-    --section-spacing: 70px;
-    --gap-card: 20px;
-  }
-
-  /* TOP */
-
-  .hero {
-    min-height: 75svh;
-    padding: 60px 15px;
-  }
-
-  .hero-title {
-    margin-bottom: 25px;
-    font-size: clamp(30px, 8vw, 48px);
-  }
-
-  .hero-copy {
-    font-size: 14px;
-    line-height: 1.9;
-  }
-
-  .hero-experience {
-    font-size: 13px;
-  }
-
-  .hero-skills {
-    font-size: 12px;
-    line-height: 1.8;
-  }
-
-  .hero-button {
-    padding: 12px 25px;
-  }
-
-  /* セクション見出し */
-
-  .portfolio-heading h2 {
-    font-size: 32px;
-    gap: 18px;
-  }
-
-  .portfolio-heading h2::before,
-  .portfolio-heading h2::after {
-    width: 6px;
-    height: 32px;
-  }
-
-  .portfolio-heading p {
-    font-size: 14px;
-  }
-
-  /* ABOUT */
-
-  .portfolio-about-layout {
-    gap: 30px;
-  }
-
-  .portfolio-about-image,
-  .about-image {
-    max-width: 320px;
-  }
-
-  .portfolio-experience-grid {
-    grid-template-columns: 1fr;
-    gap: 15px;
-  }
-
-  .portfolio-experience-card {
-    justify-content: flex-start;
-  }
-
-  .portfolio-about-text {
-    font-size: 14px;
-  }
-}
-
-/* =====================================
-   スマートフォン / 600px以下
-===================================== */
-
-@media screen and (max-width: 600px) {
-  /* セクション余白 */
-
-  .portfolio-skills {
-    padding: 60px 0;
-  }
-
-  /* 見出し */
-
-  .portfolio-heading {
-    margin-bottom: 30px;
-  }
-
-  .portfolio-heading h2 {
-    font-size: 30px;
-  }
-
-  .portfolio-heading p {
-    font-size: 13px;
-  }
-
-  /* カード */
-
-  .portfolio-skill-grid {
-    gap: 20px;
-  }
-
-  .portfolio-skill-header {
-    min-height: 80px;
-    padding: 15px 18px;
-    gap: 16px;
-  }
-
-  .portfolio-category-image {
-    width: 44px;
-    height: 44px;
-  }
-
-  .portfolio-skill-header h3 {
-    font-size: 22px;
-  }
-
-  .portfolio-skill-header p {
-    font-size: 13px;
-  }
-
-  /* カード内部 */
-
-  .portfolio-skill-items {
-    padding: 8px 16px;
-  }
-
-  /* スマホの3列配置 */
-
-  .portfolio-skill-items li.portfolio-skill-item {
-    grid-template-columns:
-      24px
-      minmax(0, 1fr)
-      auto;
-
-    grid-template-rows: auto auto;
-
-    column-gap: 12px;
-    row-gap: 4px;
-
-    padding: 14px 0;
-  }
-
-  /* アイコン */
-
-  .portfolio-skill-items img.portfolio-skill-icon {
-    grid-column: 1;
-    grid-row: 1;
-
-    width: 24px;
-    height: 24px;
-  }
-
-  /* スキル名 */
-
-  .portfolio-skill-top h4 {
-    grid-column: 2;
-    grid-row: 1;
-
-    font-size: 16px;
-    line-height: 1.4;
-  }
-
-  /* 補足説明 */
-
-  .portfolio-skill-info p {
-    grid-column: 2 / 4;
-    grid-row: 2;
-
-    font-size: 12px;
-    line-height: 1.6;
-  }
-
-  /* ラベル */
-
-  .portfolio-skill-top .portfolio-badge {
-    grid-column: 3;
-    grid-row: 1;
-
-    min-width: 75px;
-    padding: 5px 8px;
-
-    font-size: 10px;
-  }
-}
-
-/* =====================================
-   小さいスマートフォン / 380px以下
-===================================== */
-
-@media screen and (max-width: 380px) {
-  .portfolio-skill-items {
-    padding: 8px 12px;
-  }
-
-  .portfolio-skill-items li.portfolio-skill-item {
-    column-gap: 8px;
-  }
-
-  .portfolio-skill-top h4 {
-    font-size: 14px;
-  }
-
-  .portfolio-skill-info p {
-    font-size: 12px;
-  }
-
-  .portfolio-skill-top .portfolio-badge {
-    min-width: 0;
-
-    padding: 4px 6px;
-
-    font-size: 10px;
-    white-space: normal;
-  }
-}
-
-/* =====================================
-   WORKS / セクション
-===================================== */
-
-.portfolio-works {
-  padding: var(--section-spacing) 0;
-
-  background-color: #ffffff;
-  color: var(--color-text);
-}
-
-/* =====================================
-   WORKS / カード一覧
-===================================== */
-
-.portfolio-works-grid {
-  display: grid;
-
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-
-  gap: 24px;
-  align-items: stretch;
-}
-
-/* カード全体 */
-
-.portfolio-work-card {
-  display: flex;
-  flex-direction: column;
-
-  min-width: 0;
-
-  background-color: #ffffff;
-
-  border: 1px solid #d9e5ef;
-  border-radius: 16px;
-
-  overflow: hidden;
-}
-
-/* =====================================
-   WORKS / 制作画像
-===================================== */
-
-.portfolio-work-image {
-  padding: 20px 20px 0;
-}
-
-.portfolio-work-image img {
-  display: block;
-
-  width: 100%;
-  height: auto;
-
-  aspect-ratio: auto;
-  object-fit: contain;
-
-  margin: 0 auto;
-
-  border-radius: 12px;
-}
-
-/* =====================================
-   WORKS / 制作情報
-===================================== */
-
-.portfolio-work-content {
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-
-  padding: 24px;
-}
-
-/* 制作タイトル */
-
-.portfolio-work-title {
-  margin-bottom: 12px;
-
-  color: #25364a;
-
-  font-size: 25px;
-  font-weight: 700;
-  line-height: 1.5;
-}
-
-/* 自主制作ラベル */
-
-.portfolio-work-category {
-  display: inline-block;
-  align-self: flex-start;
-
-  margin-bottom: 16px;
-  padding: 5px 14px;
-
-  background-color: #dceef1;
-  color: #216575;
-
-  border-radius: 999px;
-
-  font-size: 13px;
-  font-weight: 700;
-}
-
-/* =====================================
-   WORKS / 使用技術
-===================================== */
-
-.portfolio-work-tags {
-  display: flex;
-  flex-wrap: wrap;
-
-  gap: 8px;
-
-  margin: 0 0 20px;
-  padding: 0;
-
-  list-style: none;
-}
-
-.portfolio-work-tags li {
-  padding: 5px 14px;
-
-  background-color: #e8eff7;
-  color: #25364a;
-
-  border-radius: 999px;
-
-  font-size: 13px;
-  font-weight: 600;
-}
-
-/* =====================================
-   WORKS / 制作詳細
-===================================== */
-
-.portfolio-work-details {
-  padding-top: 20px;
-
-  border-top: 1px solid #e5e7eb;
-}
-
-/* 詳細項目 */
-
-.portfolio-work-detail {
-  margin-bottom: 22px;
-}
-
-/* 見出し */
-
-.portfolio-work-detail-heading {
-  display: flex;
-  align-items: center;
-
-  gap: 12px;
-  margin-bottom: 6px;
-}
-
-/* 見出しアイコン */
-
-.work-detail-icon {
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-
-  width: 24px;
-  height: 24px;
-
-  color: #2c8ba0;
-
-  font-size: 24px;
-  font-weight: 700;
-}
-
-/* 詳細のタイトル */
-
-.portfolio-work-detail-heading h4 {
-  color: #25364a;
-
-  font-size: 16px;
-  font-weight: 700;
-}
-
-/* 詳細本文 */
-
-.portfolio-work-detail p {
-  margin-left: 36px;
-
-  color: #333333;
-
-  font-size: 14px;
-  line-height: 1.8;
-}
-
-/* 工夫したポイント */
-
-.portfolio-work-points {
-  margin: 0 0 0 36px;
-  padding-left: 18px;
-
-  color: #333333;
-
-  font-size: 14px;
-  line-height: 1.8;
-}
-
-.portfolio-work-points li {
-  list-style: disc;
-}
-
-/* =====================================
-   WORKS / リンクボタン
-===================================== */
-
-.portfolio-work-links {
-  display: flex;
-  gap: 12px;
-
-  margin-top: auto;
-  padding-top: 20px;
-}
-
-/* ボタン共通 */
-
-.portfolio-work-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-
-  flex: 1;
-  min-width: 0;
-  min-height: 48px;
-
-  padding: 12px 14px;
-
-  border-radius: 999px;
-
-  font-size: 14px;
-  font-weight: 700;
-  text-align: center;
-  line-height: 1.4;
-
-  transition:
-    background-color 0.3s,
-    color 0.3s;
-}
-
-/* サイトを見る */
-
-.portfolio-work-button.primary {
-  background-color: #2c8ba0;
-  color: #ffffff;
-  border: 1px solid #2c8ba0;
-}
-
-a.portfolio-work-button.primary:hover {
-  background-color: #216575;
-}
-
-/* ソースコード */
-
-.portfolio-work-button.secondary {
-  background-color: #ffffff;
-  color: #25364a;
-
-  border: 1px solid #25364a;
-}
-
-a.portfolio-work-button.secondary:hover {
-  background-color: #e8eff7;
-}
-
-/* 公開準備中 */
-
-.portfolio-work-button.is-pending {
-  opacity: 0.6;
-  cursor: default;
-}
-
-/* =====================================
-   WORKS / タブレット対応
-===================================== */
-
-@media screen and (max-width: 1000px) {
-  .portfolio-works-grid {
-    gap: 20px;
-  }
-
-  .portfolio-work-content {
-    padding: 20px;
-  }
-
-  .portfolio-work-title {
-    font-size: 22px;
-  }
-
-  .portfolio-work-button {
-    font-size: 12px;
-    padding: 10px;
-  }
-}
-
-/* =====================================
-   WORKS / 狭いタブレット・スマホ
-===================================== */
-
-@media screen and (max-width: 700px) {
-  .portfolio-works-grid {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-
-  .portfolio-work-card {
-    width: 100%;
-    max-width: 600px;
-    margin: 0 auto;
-  }
-}
-
-/* =====================================
-   WORKS / スマートフォン対応
-===================================== */
-
-@media screen and (max-width: 480px) {
-  .portfolio-works {
-    padding: 60px 0;
-  }
-
-  .portfolio-work-image {
-    padding: 12px 12px 0;
-  }
-
-  .portfolio-work-content {
-    padding: 18px;
-  }
-
-  .portfolio-work-title {
-    font-size: 20px;
-  }
-
-  .portfolio-work-category {
-    font-size: 12px;
-  }
-
-  .portfolio-work-tags li {
-    font-size: 12px;
-    padding: 4px 12px;
-  }
-
-  .portfolio-work-detail-heading h4 {
-    font-size: 15px;
-  }
-
-  .portfolio-work-detail p,
-  .portfolio-work-points {
-    font-size: 13px;
-  }
-
-  .portfolio-work-links {
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  .portfolio-work-button {
-    width: 100%;
-    min-height: 44px;
-    font-size: 13px;
-  }
-}
-
-/* =====================================
-   WORKS / GitHubアイコン
-===================================== */
-
-.work-github-icon {
-  display: block;
-
-  width: 22px;
-  height: 22px;
-
-  margin-right: 8px;
-
-  object-fit: contain;
-  flex-shrink: 0;
-
-  background-color: transparent;
-  border-radius: 50%;
-
-  filter: invert(1);
-  opacity: 1;
-}
+/* 共通コンテナ */
 
 .container {
   width: 100%;
@@ -2572,33 +74,450 @@ a.portfolio-work-button.secondary:hover {
 }
 
 /* =====================================
-   ABOUT / 写真のレスポンシブ表示
+   03. TOP / ファーストビュー
 ===================================== */
 
-/* PC：写真を表示 */
-@media screen and (min-width: 1101px) {
-  .portfolio-about-photo {
-    display: block;
-  }
+.hero {
+  min-height: 85svh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 70px 20px;
+
+  background-color: var(--color-bg);
+  text-align: center;
 }
 
-/* タブレット・スマホ：写真を非表示 */
-@media screen and (max-width: 1100px) {
-  .portfolio-about-photo {
-    display: none;
-  }
+/* メインタイトル */
+
+.hero-title {
+  margin-bottom: 30px;
+
+  color: var(--color-text);
+
+  font-size: clamp(36px, 6vw, 72px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.08em;
+}
+
+/* キャッチコピー */
+
+.hero-copy {
+  margin-bottom: 30px;
+
+  color: var(--color-text);
+
+  font-size: clamp(16px, 2vw, 20px);
+  font-weight: 500;
+  line-height: 2;
+}
+
+/* 実務経験 */
+
+.hero-experience {
+  margin-bottom: 12px;
+
+  color: var(--color-text);
+
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* 使用技術 */
+
+.hero-skills {
+  margin-bottom: 40px;
+
+  color: #526578;
+
+  font-size: 14px;
+}
+
+/* 制作実績ボタン */
+
+.hero-button {
+  display: inline-block;
+
+  padding: 15px 35px;
+
+  background-color: var(--color-accent);
+  color: #ffffff;
+
+  border-radius: 4px;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  transition: background-color 0.3s;
+}
+
+.hero-button span {
+  margin-left: 10px;
+
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.hero-button:hover {
+  background-color: #226d7e;
 }
 
 /* =====================================
-   WORKS / サムネイル
+   04. SECTION / 共通セクション
 ===================================== */
+
+.portfolio-skills,
+.portfolio-about,
+.portfolio-works {
+  padding: var(--section-spacing) 0;
+
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* ABOUTの区切り線 */
+
+.portfolio-about {
+  border-top: 1px solid var(--color-border);
+}
+
+/* =====================================
+   05. SECTION HEADING / 共通見出し
+===================================== */
+
+.portfolio-heading {
+  margin-bottom: 45px;
+  text-align: center;
+}
+
+.portfolio-heading h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 25px;
+  margin-bottom: 5px;
+
+  color: var(--color-text);
+
+  font-size: 44px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.3;
+}
+
+/* 見出し左右の装飾 */
+
+.portfolio-heading h2::before,
+.portfolio-heading h2::after {
+  content: "";
+
+  display: block;
+
+  width: 8px;
+  height: 45px;
+
+  border: 3px solid var(--color-accent);
+  border-radius: 3px;
+
+  transform: skewX(-40deg);
+}
+
+.portfolio-heading p {
+  color: var(--color-text);
+
+  font-size: 17px;
+  font-weight: 600;
+}
+
+/* =====================================
+   06. SKILLS / カードレイアウト
+===================================== */
+
+/* PC：3列 */
+
+.portfolio-skill-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--gap-card);
+
+  align-items: stretch;
+}
+
+/* カード全体 */
+
+.portfolio-skill-box {
+  width: 100%;
+  min-width: 0;
+
+  overflow: hidden;
+
+  background-color: var(--color-bg);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+}
+
+/* =====================================
+   07. SKILLS / カード見出し
+===================================== */
+
+.portfolio-skill-header {
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+
+  min-height: 110px;
+  padding: var(--padding-card);
+
+  background-color: var(--color-card-header);
+}
+
+/* カテゴリーアイコン */
+
+.portfolio-category-image {
+  width: var(--icon-large);
+  height: var(--icon-large);
+
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* カテゴリー名 */
+
+.portfolio-skill-header h3 {
+  margin: 0;
+
+  color: var(--color-text);
+
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.4;
+}
+
+/* 日本語カテゴリー名 */
+
+.portfolio-skill-header p {
+  margin: 0;
+
+  color: var(--color-text);
+
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* =====================================
+   08. SKILLS / スキル一覧
+===================================== */
+
+.portfolio-skill-items {
+  margin: 0;
+  padding: 8px 24px;
+
+  list-style: none;
+}
+
+/* PC：アイコン・スキル名・ラベル */
+
+.portfolio-skill-items li.portfolio-skill-item {
+  display: grid;
+
+  grid-template-columns:
+    24px
+    minmax(0, 1fr)
+    auto;
+
+  grid-template-rows: auto auto;
+
+  column-gap: 12px;
+  row-gap: 4px;
+
+  align-items: center;
+
+  padding: 12px 0;
+
+  border-bottom: 1px solid var(--color-divider);
+}
+
+/* 最後の区切り線を削除 */
+
+.portfolio-skill-items li.portfolio-skill-item:last-child {
+  border-bottom: none;
+}
+
+/* Grid配置 */
+
+.portfolio-skill-info,
+.portfolio-skill-top {
+  display: contents;
+}
+
+/* スキルアイコン */
+
+.portfolio-skill-items img.portfolio-skill-icon {
+  grid-column: 1;
+  grid-row: 1;
+
+  width: var(--icon-small);
+  height: var(--icon-small);
+
+  margin: 0;
+
+  align-self: center;
+  object-fit: contain;
+}
+
+/* スキル名 */
+
+.portfolio-skill-top h4 {
+  grid-column: 2;
+  grid-row: 1;
+
+  margin: 0;
+
+  color: var(--color-text);
+
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+
+  overflow-wrap: anywhere;
+}
+
+/* 補足説明 */
+
+.portfolio-skill-info p {
+  grid-column: 2 / 4;
+  grid-row: 2;
+
+  margin: 0;
+
+  color: var(--color-description);
+
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.6;
+
+  overflow-wrap: anywhere;
+}
+
+/* =====================================
+   09. SKILLS / 経験ラベル
+===================================== */
+
+.portfolio-skill-top .portfolio-badge {
+  grid-column: 3;
+  grid-row: 1;
+
+  justify-self: end;
+  align-self: center;
+
+  display: inline-block;
+
+  min-width: 0;
+  margin: 0;
+  padding: 5px 12px;
+
+  border-radius: 999px;
+
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+
+  text-align: center;
+  white-space: nowrap;
+}
+
+/* 実務経験 */
+
+.portfolio-skill-top .badge-work {
+  background-color: var(--badge-work-bg);
+  color: var(--badge-work-text);
+}
+
+/* 自主制作・個人活動 */
+
+.portfolio-skill-top .badge-personal,
+.portfolio-skill-top .badge-activity {
+  background-color: var(--badge-personal-bg);
+  color: var(--badge-personal-text);
+}
+
+/* 学習中 */
+
+.portfolio-skill-top .badge-learning {
+  background-color: var(--badge-learning-bg);
+  color: var(--badge-learning-text);
+}
+
+/* =====================================
+   10. SKILLS / GitHubアイコン
+===================================== */
+
+.portfolio-skill-items img.github-icon {
+  width: var(--icon-small);
+  height: var(--icon-small);
+
+  background-color: transparent;
+  border-radius: 50%;
+
+  filter: invert(1);
+  opacity: 1;
+}
+
+/* =====================================
+   11. WORKS / カード一覧
+===================================== */
+
+/* PC：2列 */
+
+.portfolio-works-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* カード全体 */
+
+.portfolio-work-card {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+
+  background-color: var(--color-bg);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+
+  overflow: hidden;
+}
+
+/* =====================================
+   12. WORKS / サムネイル
+===================================== */
+
+.portfolio-work-image {
+  padding: 20px 20px 0;
+}
 
 .portfolio-work-image img {
   display: block;
 
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: auto;
 
+  aspect-ratio: 4 / 3;
   object-fit: contain;
 
   margin: 0 auto;
@@ -2607,85 +526,771 @@ a.portfolio-work-button.secondary:hover {
 }
 
 /* =====================================
-   WORKS / タブレット対応
-   1100px以下
+   13. WORKS / 制作情報
+===================================== */
+
+.portfolio-work-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+
+  padding: 24px;
+}
+
+/* 作品名 */
+
+.portfolio-work-title {
+  margin-bottom: 12px;
+
+  color: var(--color-text);
+
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* 自主制作ラベル */
+
+.portfolio-work-category {
+  display: inline-block;
+  align-self: flex-start;
+
+  margin-bottom: 16px;
+  padding: 5px 14px;
+
+  background-color: var(--badge-work-bg);
+  color: var(--badge-work-text);
+
+  border-radius: 999px;
+
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* =====================================
+   14. WORKS / 使用技術タグ
+===================================== */
+
+.portfolio-work-tags {
+  display: flex;
+  flex-wrap: wrap;
+
+  gap: 8px;
+
+  margin: 0 0 20px;
+  padding: 0;
+
+  list-style: none;
+}
+
+.portfolio-work-tags li {
+  padding: 5px 14px;
+
+  background-color: var(--badge-personal-bg);
+  color: var(--badge-personal-text);
+
+  border-radius: 999px;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* =====================================
+   15. WORKS / 制作詳細
+===================================== */
+
+.portfolio-work-details {
+  padding-top: 20px;
+
+  border-top: 1px solid var(--color-divider);
+}
+
+/* 詳細項目 */
+
+.portfolio-work-detail {
+  margin-bottom: 22px;
+}
+
+/* 見出し */
+
+.portfolio-work-detail-heading {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+  margin-bottom: 6px;
+}
+
+/* 制作概要・制作期間・工夫したポイントのアイコン */
+
+.work-detail-icon {
+  display: block;
+
+  width: 24px;
+  height: 24px;
+
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* 詳細タイトル */
+
+.portfolio-work-detail-heading h4 {
+  margin: 0;
+
+  color: var(--color-text);
+
+  font-size: 16px;
+  font-weight: 700;
+}
+
+/* 詳細本文 */
+
+.portfolio-work-detail p {
+  margin-left: 36px;
+
+  color: #333333;
+
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* 工夫したポイント */
+
+.portfolio-work-points {
+  margin: 0 0 0 36px;
+  padding-left: 18px;
+
+  color: #333333;
+
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.portfolio-work-points li {
+  list-style: disc;
+}
+
+/* =====================================
+   16. WORKS / リンクボタン
+===================================== */
+
+.portfolio-work-links {
+  display: flex;
+
+  gap: 12px;
+
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+/* ボタン共通 */
+
+.portfolio-work-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex: 1;
+  min-width: 0;
+  min-height: 48px;
+
+  padding: 12px 14px;
+
+  border-radius: 999px;
+
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.4;
+
+  overflow-wrap: anywhere;
+
+  transition:
+    background-color 0.3s,
+    color 0.3s;
+}
+
+/* サイトを見る */
+
+.portfolio-work-button.primary {
+  background-color: var(--color-accent);
+  color: #ffffff;
+
+  border: 1px solid var(--color-accent);
+}
+
+a.portfolio-work-button.primary:hover {
+  background-color: #216575;
+}
+
+/* ソースコード */
+
+.portfolio-work-button.secondary {
+  background-color: #ffffff;
+  color: var(--color-text);
+
+  border: 1px solid var(--color-text);
+}
+
+a.portfolio-work-button.secondary:hover {
+  background-color: var(--badge-personal-bg);
+}
+
+/* 公開準備中 */
+
+.portfolio-work-button.is-pending {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* GitHubアイコン */
+
+.work-github-icon {
+  display: block;
+
+  width: 22px;
+  height: 22px;
+
+  margin-right: 8px;
+
+  object-fit: contain;
+  flex-shrink: 0;
+
+  background-color: transparent;
+  border-radius: 50%;
+
+  filter: invert(1);
+  opacity: 1;
+}
+
+/* =====================================
+   17. ABOUT / 全体レイアウト
+===================================== */
+
+.portfolio-about-layout {
+  display: grid;
+
+  grid-template-columns: 30% minmax(0, 1fr);
+
+  align-items: center;
+  gap: 45px;
+}
+
+/* 写真エリア */
+
+.portfolio-about-photo {
+  width: 100%;
+  min-width: 0;
+}
+
+/* ABOUT写真 */
+
+.portfolio-about-image,
+.about-image {
+  display: block;
+
+  width: 100%;
+  max-width: 350px;
+  height: auto;
+
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+
+  border-radius: 45% 55% 35% 65% / 50% 35% 65% 50%;
+}
+
+/* 右側コンテンツ */
+
+.portfolio-about-content {
+  min-width: 0;
+}
+
+/* =====================================
+   18. ABOUT / 経験カード
+===================================== */
+
+.portfolio-experience-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: var(--gap-card);
+  margin-bottom: 30px;
+}
+
+/* 経験カード */
+
+.portfolio-experience-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 25px;
+  padding: 20px;
+
+  background-color: #f8fbfd;
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+}
+
+/* 経験カードアイコン */
+
+.portfolio-experience-image {
+  width: var(--icon-large);
+  height: var(--icon-large);
+
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* 経験カード見出し */
+
+.portfolio-experience-card h3 {
+  margin-bottom: 10px;
+
+  color: var(--color-text);
+
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* 経験年数 */
+
+.portfolio-experience-number {
+  display: inline-block;
+
+  color: var(--color-text);
+
+  border-bottom: 6px solid var(--color-accent);
+
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.portfolio-experience-number span {
+  font-size: 20px;
+}
+
+/* =====================================
+   19. ABOUT / 自己紹介文
+===================================== */
+
+.portfolio-about-text {
+  color: var(--color-text);
+
+  font-size: 15px;
+  line-height: 2;
+}
+
+.portfolio-about-text p {
+  margin-bottom: 12px;
+}
+
+/* =====================================
+   20. RESPONSIVE / 1100px以下
+   タブレット・スマートフォン
 ===================================== */
 
 @media screen and (max-width: 1100px) {
-  /* カードを1列にする */
-  .portfolio-works-grid {
+  /* ---------- SKILLS ---------- */
+
+  .portfolio-skill-grid {
     grid-template-columns: 1fr;
     gap: 24px;
   }
 
-  /* カードの最大幅 */
-  .portfolio-work-card {
-    width: 100%;
-    max-width: 700px;
+  .portfolio-skill-box {
+    max-width: 850px;
     margin: 0 auto;
   }
 
-  /* カード内部 */
+  .portfolio-skill-header {
+    min-height: 90px;
+    padding: 18px 24px;
+  }
+
+  .portfolio-skill-items {
+    padding: 10px 24px;
+  }
+
+  .portfolio-skill-items li.portfolio-skill-item {
+    padding: 16px 0;
+    gap: 16px;
+  }
+
+  /* ---------- WORKS ---------- */
+
+  .portfolio-works .container {
+    width: 90%;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .portfolio-works-grid {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 24px;
+
+    width: 100%;
+    min-width: 0;
+
+    justify-items: center;
+  }
+
+  .portfolio-work-card {
+    width: 100%;
+    max-width: 700px;
+    min-width: 0;
+
+    margin: 0 auto;
+  }
+
   .portfolio-work-content {
     padding: 20px;
+    min-width: 0;
   }
 
-  /* 作品名 */
+  .portfolio-work-image {
+    min-width: 0;
+  }
+
+  .portfolio-work-image img {
+    max-width: 100%;
+  }
+
   .portfolio-work-title {
     font-size: 22px;
+    overflow-wrap: anywhere;
   }
 
-  /* 補足説明 */
+  .portfolio-work-detail {
+    overflow-wrap: anywhere;
+  }
+
   .portfolio-work-detail p,
   .portfolio-work-points {
     font-size: 15px;
   }
 
-  /* サムネイル */
-  .portfolio-work-image img {
-    aspect-ratio: 4 / 3;
+  /* ---------- ABOUT ---------- */
+
+  .portfolio-about-layout {
+    grid-template-columns: 1fr;
+  }
+
+  /* 写真を非表示 */
+
+  .portfolio-about-photo {
+    display: none;
+  }
+
+  .portfolio-experience-image {
+    width: 55px;
+    height: 55px;
   }
 }
 
 /* =====================================
-   WORKS / スマートフォン対応
-   600px以下
+   21. RESPONSIVE / 601px〜1100px
+   タブレット
+===================================== */
+
+@media screen and (min-width: 601px) and (max-width: 1100px) {
+  /* ---------- SKILLS ---------- */
+
+  .portfolio-skill-items li.portfolio-skill-item {
+    grid-template-columns:
+      28px
+      minmax(110px, auto)
+      minmax(0, 1fr)
+      auto;
+
+    grid-template-rows: auto;
+
+    align-items: center;
+    column-gap: 16px;
+  }
+
+  /* アイコン */
+
+  .portfolio-skill-items img.portfolio-skill-icon {
+    grid-column: 1;
+    grid-row: 1;
+
+    width: 28px;
+    height: 28px;
+  }
+
+  /* スキル名 */
+
+  .portfolio-skill-top h4 {
+    grid-column: 2;
+    grid-row: 1;
+
+    font-size: 18px;
+  }
+
+  /* 補足説明 */
+
+  .portfolio-skill-info p {
+    grid-column: 3;
+    grid-row: 1;
+
+    font-size: 14px;
+  }
+
+  /* ラベル */
+
+  .portfolio-skill-top .portfolio-badge {
+    grid-column: 4;
+    grid-row: 1;
+
+    min-width: 120px;
+  }
+
+  /* GitHub */
+
+  .portfolio-skill-items img.github-icon {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+/* =====================================
+   22. RESPONSIVE / 1000px以下
+   WORKSボタン微調整
+===================================== */
+
+@media screen and (max-width: 1000px) {
+  .portfolio-work-button {
+    font-size: 12px;
+    padding: 10px;
+  }
+}
+
+/* =====================================
+   23. RESPONSIVE / 768px以下
+===================================== */
+
+@media screen and (max-width: 768px) {
+  :root {
+    --section-spacing: 70px;
+    --gap-card: 20px;
+  }
+
+  /* ---------- TOP ---------- */
+
+  .hero {
+    min-height: 75svh;
+    padding: 60px 15px;
+  }
+
+  .hero-title {
+    margin-bottom: 25px;
+    font-size: clamp(30px, 8vw, 48px);
+  }
+
+  .hero-copy {
+    font-size: 14px;
+    line-height: 1.9;
+  }
+
+  .hero-experience {
+    font-size: 13px;
+  }
+
+  .hero-skills {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .hero-button {
+    padding: 12px 25px;
+  }
+
+  /* ---------- SECTION HEADING ---------- */
+
+  .portfolio-heading h2 {
+    font-size: 32px;
+    gap: 18px;
+  }
+
+  .portfolio-heading h2::before,
+  .portfolio-heading h2::after {
+    width: 6px;
+    height: 32px;
+  }
+
+  .portfolio-heading p {
+    font-size: 14px;
+  }
+
+  /* ---------- ABOUT ---------- */
+
+  .portfolio-about-layout {
+    gap: 30px;
+  }
+
+  .portfolio-experience-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .portfolio-experience-card {
+    justify-content: flex-start;
+  }
+
+  .portfolio-about-text {
+    font-size: 14px;
+  }
+}
+
+/* =====================================
+   24. RESPONSIVE / 600px以下
+   スマートフォン
 ===================================== */
 
 @media screen and (max-width: 600px) {
-  /* カード配置 */
+  /* ---------- SECTION ---------- */
+
+  .portfolio-skills,
+  .portfolio-works {
+    padding: 60px 0;
+  }
+
+  .portfolio-heading {
+    margin-bottom: 30px;
+  }
+
+  .portfolio-heading h2 {
+    font-size: 30px;
+  }
+
+  .portfolio-heading p {
+    font-size: 13px;
+  }
+
+  /* ---------- SKILLS ---------- */
+
+  .portfolio-skill-grid {
+    gap: 20px;
+  }
+
+  .portfolio-skill-header {
+    min-height: 80px;
+    padding: 15px 18px;
+    gap: 16px;
+  }
+
+  .portfolio-category-image {
+    width: 44px;
+    height: 44px;
+  }
+
+  .portfolio-skill-header h3 {
+    font-size: 22px;
+  }
+
+  .portfolio-skill-header p {
+    font-size: 13px;
+  }
+
+  .portfolio-skill-items {
+    padding: 8px 16px;
+  }
+
+  /* スマホ：3列配置 */
+
+  .portfolio-skill-items li.portfolio-skill-item {
+    grid-template-columns:
+      24px
+      minmax(0, 1fr)
+      auto;
+
+    grid-template-rows: auto auto;
+
+    column-gap: 12px;
+    row-gap: 4px;
+
+    padding: 14px 0;
+  }
+
+  /* アイコン */
+
+  .portfolio-skill-items img.portfolio-skill-icon {
+    grid-column: 1;
+    grid-row: 1;
+
+    width: 24px;
+    height: 24px;
+  }
+
+  /* スキル名 */
+
+  .portfolio-skill-top h4 {
+    grid-column: 2;
+    grid-row: 1;
+
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  /* 補足説明 */
+
+  .portfolio-skill-info p {
+    grid-column: 2 / 4;
+    grid-row: 2;
+
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  /* ラベル */
+
+  .portfolio-skill-top .portfolio-badge {
+    grid-column: 3;
+    grid-row: 1;
+
+    min-width: 75px;
+    padding: 5px 8px;
+
+    font-size: 10px;
+  }
+
+  /* ---------- WORKS ---------- */
+
+  .portfolio-works .container {
+    width: calc(100% - 32px);
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
   .portfolio-works-grid {
     grid-template-columns: 1fr;
     gap: 20px;
   }
 
-  /* カード内部 */
   .portfolio-work-content {
     padding: 16px;
   }
 
-  /* サムネイル周囲の余白 */
   .portfolio-work-image {
     padding: 12px 12px 0;
   }
 
-  /* サムネイル */
-  .portfolio-work-image img {
-    aspect-ratio: 4 / 3;
-  }
-
-  /* 作品名 */
   .portfolio-work-title {
     font-size: 20px;
   }
 
-  /* 補足説明 */
   .portfolio-work-detail p,
   .portfolio-work-points {
     font-size: 14px;
   }
 
-  /* 使用技術タグ */
   .portfolio-work-tags {
     gap: 6px;
   }
@@ -2695,7 +1300,8 @@ a.portfolio-work-button.secondary:hover {
     padding: 4px 12px;
   }
 
-  /* ボタンを縦並びに */
+  /* ボタンを縦並び */
+
   .portfolio-work-links {
     flex-direction: column;
     gap: 10px;
@@ -2704,78 +1310,57 @@ a.portfolio-work-button.secondary:hover {
   .portfolio-work-button {
     width: 100%;
     min-height: 44px;
+
     font-size: 13px;
   }
 }
 
 /* =====================================
-   レスポンシブ / 横幅・中央揃えの調整
+   25. RESPONSIVE / 480px以下
 ===================================== */
 
-@media screen and (max-width: 1100px) {
-  /* WORKSのコンテンツ幅 */
-  .portfolio-works .container {
-    width: 90%;
-    max-width: 100%;
-    margin-left: auto;
-    margin-right: auto;
-    box-sizing: border-box;
+@media screen and (max-width: 480px) {
+  /* ---------- WORKS ---------- */
+
+  .portfolio-work-category {
+    font-size: 12px;
   }
 
-  /* カード一覧 */
-  .portfolio-works-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    justify-items: center;
-    width: 100%;
-    min-width: 0;
-  }
-
-  /* カード */
-  .portfolio-work-card {
-    width: 100%;
-    max-width: 700px;
-    min-width: 0;
-    margin-left: auto;
-    margin-right: auto;
-    box-sizing: border-box;
-  }
-
-  /* 画像・カード内部 */
-  .portfolio-work-content,
-  .portfolio-work-image {
-    min-width: 0;
-    box-sizing: border-box;
-  }
-
-  .portfolio-work-image img {
-    max-width: 100%;
-  }
-
-  /* 長い文字列がはみ出すのを防ぐ */
-  .portfolio-work-title,
-  .portfolio-work-detail,
-  .portfolio-work-button {
-    overflow-wrap: anywhere;
+  .portfolio-work-detail-heading h4 {
+    font-size: 15px;
   }
 }
 
 /* =====================================
-   WORKS / スマートフォン
+   26. RESPONSIVE / 380px以下
+   小さいスマートフォン
 ===================================== */
 
-@media screen and (max-width: 600px) {
-  .portfolio-works .container {
-    width: calc(100% - 32px);
-    max-width: 100%;
-    margin: 0 auto;
+@media screen and (max-width: 380px) {
+  /* ---------- SKILLS ---------- */
+
+  .portfolio-skill-items {
+    padding: 8px 12px;
   }
 
-  .portfolio-works-grid {
-    gap: 20px;
+  .portfolio-skill-items li.portfolio-skill-item {
+    column-gap: 8px;
   }
 
-  .portfolio-work-content {
-    padding: 16px;
+  .portfolio-skill-top h4 {
+    font-size: 14px;
+  }
+
+  .portfolio-skill-info p {
+    font-size: 12px;
+  }
+
+  .portfolio-skill-top .portfolio-badge {
+    min-width: 0;
+
+    padding: 4px 6px;
+
+    font-size: 10px;
+    white-space: normal;
   }
 }
