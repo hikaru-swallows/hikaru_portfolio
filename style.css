@@ -1,4 +1,26 @@
 /* =====================================
+   全体のレイアウト調整
+===================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* =====================================
    DESIGN SYSTEM / 共通設定
 ===================================== */
 
@@ -1244,97 +1266,6 @@ a.portfolio-work-button.secondary:hover {
 .portfolio-work-button.is-pending {
   opacity: 0.6;
   cursor: default;
-}
-
-/* =====================================
-   WORKS / タブレット対応
-===================================== */
-
-@media screen and (max-width: 1000px) {
-  .portfolio-works-grid {
-    gap: 20px;
-  }
-
-  .portfolio-work-content {
-    padding: 20px;
-  }
-
-  .portfolio-work-title {
-    font-size: 22px;
-  }
-
-  .portfolio-work-button {
-    font-size: 12px;
-    padding: 10px;
-  }
-}
-
-/* =====================================
-   WORKS / 狭いタブレット・スマホ
-===================================== */
-
-@media screen and (max-width: 700px) {
-  .portfolio-works-grid {
-    grid-template-columns: 1fr;
-    gap: 24px;
-  }
-
-  .portfolio-work-card {
-    width: 100%;
-    max-width: 600px;
-    margin: 0 auto;
-  }
-}
-
-/* =====================================
-   WORKS / スマートフォン対応
-===================================== */
-
-@media screen and (max-width: 480px) {
-  .portfolio-works {
-    padding: 60px 0;
-  }
-
-  .portfolio-work-image {
-    padding: 12px 12px 0;
-  }
-
-  .portfolio-work-content {
-    padding: 18px;
-  }
-
-  .portfolio-work-title {
-    font-size: 20px;
-  }
-
-  .portfolio-work-category {
-    font-size: 12px;
-  }
-
-  .portfolio-work-tags li {
-    font-size: 12px;
-    padding: 4px 12px;
-  }
-
-  .portfolio-work-detail-heading h4 {
-    font-size: 15px;
-  }
-
-  .portfolio-work-detail p,
-  .portfolio-work-points {
-    font-size: 13px;
-  }
-
-  .portfolio-work-links {
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  .portfolio-work-button {
-    width: 100%;
-    min-height: 44px;
-    font-size: 13px;
-  }
 }
 
 /* =====================================
@@ -2638,4 +2569,213 @@ a.portfolio-work-button.secondary:hover {
   max-width: 1280px;
   margin: 0 auto;
   padding: 0 24px;
+}
+
+/* =====================================
+   ABOUT / 写真のレスポンシブ表示
+===================================== */
+
+/* PC：写真を表示 */
+@media screen and (min-width: 1101px) {
+  .portfolio-about-photo {
+    display: block;
+  }
+}
+
+/* タブレット・スマホ：写真を非表示 */
+@media screen and (max-width: 1100px) {
+  .portfolio-about-photo {
+    display: none;
+  }
+}
+
+/* =====================================
+   WORKS / サムネイル
+===================================== */
+
+.portfolio-work-image img {
+  display: block;
+
+  width: 100%;
+  aspect-ratio: 4 / 3;
+
+  object-fit: contain;
+
+  margin: 0 auto;
+
+  border-radius: 12px;
+}
+
+/* =====================================
+   WORKS / タブレット対応
+   1100px以下
+===================================== */
+
+@media screen and (max-width: 1100px) {
+  /* カードを1列にする */
+  .portfolio-works-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  /* カードの最大幅 */
+  .portfolio-work-card {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  /* カード内部 */
+  .portfolio-work-content {
+    padding: 20px;
+  }
+
+  /* 作品名 */
+  .portfolio-work-title {
+    font-size: 22px;
+  }
+
+  /* 補足説明 */
+  .portfolio-work-detail p,
+  .portfolio-work-points {
+    font-size: 15px;
+  }
+
+  /* サムネイル */
+  .portfolio-work-image img {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+/* =====================================
+   WORKS / スマートフォン対応
+   600px以下
+===================================== */
+
+@media screen and (max-width: 600px) {
+  /* カード配置 */
+  .portfolio-works-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  /* カード内部 */
+  .portfolio-work-content {
+    padding: 16px;
+  }
+
+  /* サムネイル周囲の余白 */
+  .portfolio-work-image {
+    padding: 12px 12px 0;
+  }
+
+  /* サムネイル */
+  .portfolio-work-image img {
+    aspect-ratio: 4 / 3;
+  }
+
+  /* 作品名 */
+  .portfolio-work-title {
+    font-size: 20px;
+  }
+
+  /* 補足説明 */
+  .portfolio-work-detail p,
+  .portfolio-work-points {
+    font-size: 14px;
+  }
+
+  /* 使用技術タグ */
+  .portfolio-work-tags {
+    gap: 6px;
+  }
+
+  .portfolio-work-tags li {
+    font-size: 12px;
+    padding: 4px 12px;
+  }
+
+  /* ボタンを縦並びに */
+  .portfolio-work-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .portfolio-work-button {
+    width: 100%;
+    min-height: 44px;
+    font-size: 13px;
+  }
+}
+
+/* =====================================
+   レスポンシブ / 横幅・中央揃えの調整
+===================================== */
+
+@media screen and (max-width: 1100px) {
+  /* WORKSのコンテンツ幅 */
+  .portfolio-works .container {
+    width: 90%;
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+  }
+
+  /* カード一覧 */
+  .portfolio-works-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    width: 100%;
+    min-width: 0;
+  }
+
+  /* カード */
+  .portfolio-work-card {
+    width: 100%;
+    max-width: 700px;
+    min-width: 0;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+  }
+
+  /* 画像・カード内部 */
+  .portfolio-work-content,
+  .portfolio-work-image {
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  .portfolio-work-image img {
+    max-width: 100%;
+  }
+
+  /* 長い文字列がはみ出すのを防ぐ */
+  .portfolio-work-title,
+  .portfolio-work-detail,
+  .portfolio-work-button {
+    overflow-wrap: anywhere;
+  }
+}
+
+/* =====================================
+   WORKS / スマートフォン
+===================================== */
+
+@media screen and (max-width: 600px) {
+  .portfolio-works .container {
+    width: calc(100% - 32px);
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .portfolio-works-grid {
+    gap: 20px;
+  }
+
+  .portfolio-work-content {
+    padding: 16px;
+  }
 }
