@@ -6,21 +6,8 @@ $(function () {
   const $menuButton = $(".site-menu-toggle");
   const $navigation = $(".site-nav");
 
-  // メニューを閉じる
-  function closeMenu() {
-    $menuButton.removeClass("is-open");
-    $navigation.removeClass("is-open");
-
-    $menuButton.attr({
-      "aria-expanded": "false",
-      "aria-label": "メニューを開く",
-    });
-  }
-
-  // ハンバーガーメニューをクリック
-  $menuButton.on("click", function () {
-    const isOpen = !$navigation.hasClass("is-open");
-
+  // メニューの開閉状態を更新する
+  function setMenuState(isOpen) {
     $menuButton.toggleClass("is-open", isOpen);
     $navigation.toggleClass("is-open", isOpen);
 
@@ -28,8 +15,18 @@ $(function () {
       "aria-expanded": String(isOpen),
       "aria-label": isOpen ? "メニューを閉じる" : "メニューを開く",
     });
-  });
+  }
 
+  // メニューを閉じる
+  function closeMenu() {
+    setMenuState(false);
+  }
+
+  // ハンバーガーメニューをクリック
+  $menuButton.on("click", function () {
+    const isOpen = !$navigation.hasClass("is-open");
+    setMenuState(isOpen);
+  });
   // メニューのリンクをクリックしたら閉じる
   $navigation.find("a").on("click", function () {
     closeMenu();
@@ -37,14 +34,16 @@ $(function () {
 
   // Escキーで閉じる
   $(document).on("keydown", function (event) {
-    if (event.key === "Escape") {
+    if (event.key === "Escape" && $navigation.hasClass("is-open")) {
       closeMenu();
+      $menuButton.trigger("focus");
     }
   });
-
   // PC・タブレット表示に戻ったら閉じる
-  $(window).on("resize", function () {
-    if ($(window).width() > 600) {
+  const mobileMedia = window.matchMedia("(max-width: 600px)");
+
+  mobileMedia.addEventListener("change", function (event) {
+    if (!event.matches) {
       closeMenu();
     }
   });

@@ -11,8 +11,6 @@
   --badge-work-text: #216575;
   --badge-personal-bg: #e8eff7;
   --badge-personal-text: #25364a;
-  --badge-learning-bg: #f0f1f3;
-  --badge-learning-text: #666;
   --radius-card: 16px;
   --gap-card: 24px;
   --padding-card: 20px;
@@ -257,8 +255,8 @@ img {
   font-size: 23px;
   font-weight: 700;
 }
-.top-hero-experience-note {
-  font-size: 15px !important;
+.top-hero-experience-text .top-hero-experience-note {
+  font-size: 13px;
 }
 .top-hero-tags {
   display: flex;
@@ -341,61 +339,7 @@ img {
   outline-offset: 6px;
   border-radius: 4px;
 }
-/* 05. LEGACY HERO / 互換用 */
-.hero {
-  min-height: 85svh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 70px 20px;
-  background: #fff;
-  text-align: center;
-}
-.hero-title {
-  margin-bottom: 30px;
-  color: var(--color-text);
-  font-size: clamp(36px, 6vw, 72px);
-  font-weight: 700;
-  line-height: 1.2;
-  letter-spacing: 0.08em;
-}
-.hero-copy {
-  margin-bottom: 30px;
-  color: var(--color-text);
-  font-size: clamp(16px, 2vw, 20px);
-  font-weight: 500;
-  line-height: 2;
-}
-.hero-experience {
-  margin-bottom: 12px;
-  color: var(--color-text);
-  font-size: 15px;
-  font-weight: 500;
-}
-.hero-skills {
-  margin-bottom: 40px;
-  color: #526578;
-  font-size: 14px;
-}
-.hero-button {
-  display: inline-block;
-  padding: 15px 35px;
-  background: var(--color-accent);
-  color: #fff;
-  border-radius: 4px;
-  font-size: 14px;
-  font-weight: 700;
-  transition: background-color 0.3s;
-}
-.hero-button span {
-  margin-left: 10px;
-  font-size: 12px;
-  font-weight: 400;
-}
-.hero-button:hover {
-  background: #226d7e;
-}
-/* 06. SECTION */
+/* 05. SECTION */
 .portfolio-skills,
 .portfolio-about,
 .portfolio-works {
@@ -437,7 +381,7 @@ img {
   font-size: 17px;
   font-weight: 600;
 }
-/* 07. SKILLS */
+/* 06.SKILLS */
 .portfolio-skill-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -557,10 +501,6 @@ img {
   background: var(--badge-personal-bg);
   color: var(--badge-personal-text);
 }
-.portfolio-skill-top .badge-learning {
-  background: var(--badge-learning-bg);
-  color: var(--badge-learning-text);
-}
 .portfolio-skill-items img.github-icon {
   width: var(--icon-small);
   height: var(--icon-small);
@@ -569,11 +509,11 @@ img {
   filter: invert(1);
   opacity: 1;
 }
-/* 08. WORKS */
+/* 07. WORKS */
 .portfolio-works-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+  gap: var(--gap-card);
   align-items: stretch;
 }
 .portfolio-work-card {
@@ -720,10 +660,6 @@ a.portfolio-work-button.primary:hover {
 a.portfolio-work-button.secondary:hover {
   background: var(--badge-personal-bg);
 }
-.portfolio-work-button.is-pending {
-  opacity: 0.6;
-  cursor: default;
-}
 .work-github-icon {
   display: block;
   width: 22px;
@@ -736,7 +672,7 @@ a.portfolio-work-button.secondary:hover {
   filter: invert(1);
   opacity: 1;
 }
-/* 09. ABOUT */
+/* 08. ABOUT */
 .portfolio-about-layout {
   display: grid;
   grid-template-columns: 30% minmax(0, 1fr);
@@ -747,7 +683,6 @@ a.portfolio-work-button.secondary:hover {
   width: 100%;
   min-width: 0;
 }
-.portfolio-about-image,
 .about-image {
   display: block;
   width: 100%;
@@ -809,7 +744,7 @@ a.portfolio-work-button.secondary:hover {
   margin-bottom: 12px;
 }
 /* =====================================
-   10. CONTACT / お問い合わせ
+   09. CONTACT
 ===================================== */
 .portfolio-contact {
   position: relative;
@@ -883,9 +818,6 @@ a.portfolio-work-button.secondary:hover {
   font-weight: 500;
   line-height: 2;
   letter-spacing: 0.04em;
-}
-.contact-sp-break {
-  display: none;
 }
 .contact-buttons {
   display: flex;
@@ -968,7 +900,7 @@ a.portfolio-work-button.secondary:hover {
 }
 
 /* =====================================
-   11. FOOTER / フッター
+   10. FOOTER
 ===================================== */
 .site-footer {
   background-color: #203e59;
@@ -1062,7 +994,7 @@ a.portfolio-work-button.secondary:hover {
   letter-spacing: 0.03em;
 }
 
-/* 12. RESPONSIVE / 1100px以下 */
+/* 11. RESPONSIVE / 1100px以下 */
 @media (max-width: 1100px) {
   .portfolio-skill-grid {
     grid-template-columns: 1fr;
@@ -1160,7 +1092,7 @@ a.portfolio-work-button.secondary:hover {
     gap: 25px;
   }
 }
-/* 13. RESPONSIVE / タブレット */
+/* 12. RESPONSIVE / タブレット */
 @media (min-width: 601px) and (max-width: 1100px) {
   .site-header-inner {
     flex-direction: row;
@@ -1298,38 +1230,18 @@ a.portfolio-work-button.secondary:hover {
     height: 28px;
   }
 }
+/* 13. RESPONSIVE / 1000px以下 */
 @media (max-width: 1000px) {
   .portfolio-work-button {
     font-size: 12px;
     padding: 10px;
   }
 }
+/* 14. RESPONSIVE / 768px以下 */
 @media (max-width: 768px) {
   :root {
     --section-spacing: 70px;
     --gap-card: 20px;
-  }
-  .hero {
-    min-height: 75svh;
-    padding: 60px 15px;
-  }
-  .hero-title {
-    margin-bottom: 25px;
-    font-size: clamp(30px, 8vw, 48px);
-  }
-  .hero-copy {
-    font-size: 14px;
-    line-height: 1.9;
-  }
-  .hero-experience {
-    font-size: 13px;
-  }
-  .hero-skills {
-    font-size: 12px;
-    line-height: 1.8;
-  }
-  .hero-button {
-    padding: 12px 25px;
   }
   .portfolio-heading h2 {
     font-size: 32px;
@@ -1357,7 +1269,7 @@ a.portfolio-work-button.secondary:hover {
     font-size: 14px;
   }
 }
-/* 16. RESPONSIVE / スマートフォン */
+/* 15. RESPONSIVE / スマートフォン */
 @media (max-width: 600px) {
   .site-header-inner {
     position: relative;
@@ -1507,8 +1419,8 @@ a.portfolio-work-button.secondary:hover {
   .top-hero-highlight {
     font-size: 19px;
   }
-  .top-hero-experience-note {
-    font-size: 13px !important;
+  .top-hero-experience-text .top-hero-experience-note {
+    font-size: 15px;
   }
   .top-hero-tags {
     display: flex;
@@ -1660,9 +1572,6 @@ a.portfolio-work-button.secondary:hover {
     font-size: 15px;
     line-height: 1.9;
   }
-  .contact-sp-break {
-    display: inline;
-  }
   .contact-buttons {
     flex-direction: column;
     gap: 15px;
@@ -1708,6 +1617,7 @@ a.portfolio-work-button.secondary:hover {
     font-size: 11px;
   }
 }
+/* 16. RESPONSIVE / 480px以下 */
 @media (max-width: 480px) {
   .portfolio-work-category {
     font-size: 12px;
@@ -1716,6 +1626,7 @@ a.portfolio-work-button.secondary:hover {
     font-size: 15px;
   }
 }
+/* 17. RESPONSIVE / 380px以下 */
 @media (max-width: 380px) {
   .site-header-inner {
     padding: 12px 15px;
@@ -1774,14 +1685,14 @@ a.portfolio-work-button.secondary:hover {
     white-space: normal;
   }
 }
-/* 19. iPad mini付近の葉 */
+/* 18. iPad mini付近の葉 */
 @media (min-width: 601px) and (max-width: 850px) {
   .contact-leaf {
     left: calc(50% + 125px);
     width: 75px;
   }
 }
-/* 20. 動きを抑える */
+/* 19. 動きを抑える */
 @media (prefers-reduced-motion: reduce) {
   .top-scroll,
   .top-hero-button,
@@ -1799,4 +1710,10 @@ a.portfolio-work-button.secondary:hover {
   .contact-button:hover {
     transform: none;
   }
+}
+/* 20. FOCUS / キーボード操作 */
+.top-hero-button:focus-visible,
+.portfolio-work-button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
 }

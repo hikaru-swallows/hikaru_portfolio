@@ -7,9 +7,8 @@
     <!-- ページの説明 -->
     <meta
       name="description"
-      content="丁寧なコーディングで、分かりやすく、使いやすいWebサイトを───。"
+      content="Web制作・CMS運用の実務経験を持つHikaruのポートフォリオサイト。HTML・CSS・JavaScriptなどのスキルや制作実績、これまでの経験をご紹介します。"
     />
-
     <!-- ページタイトル -->
     <title>Hikaru | Portfolio</title>
     <!-- ファビコン -->
@@ -18,73 +17,68 @@
     <!-- CSS -->
     <link rel="stylesheet" href="style.css" />
   </head>
-
   <body>
-    <!-- =========================
-         MAIN
-    ========================= -->
-    <main>
-      <!-- =====================================
+    <!-- =====================================
      HEADER / ヘッダー
 ===================================== -->
 
-      <header class="site-header">
-        <div class="site-header-inner">
-          <!-- ロゴ -->
-          <a href="#top" class="site-logo">
-            <img src="image/leaf.png" alt="" class="site-logo-leaf" />
+    <header class="site-header">
+      <div class="site-header-inner">
+        <!-- ロゴ -->
+        <a href="#top" class="site-logo">
+          <img src="image/leaf.png" alt="" class="site-logo-leaf" />
 
-            <span>Hikaru Portfolio</span>
-          </a>
+          <span>Hikaru Portfolio</span>
+        </a>
 
-          <!-- スマートフォン用メニューボタン -->
-          <button
-            class="site-menu-toggle"
-            type="button"
-            aria-label="メニューを開く"
-            aria-controls="site-navigation"
-            aria-expanded="false"
-          >
-            <span></span>
-            <span></span>
-            <span></span>
-          </button>
+        <!-- スマートフォン用メニューボタン -->
+        <button
+          class="site-menu-toggle"
+          type="button"
+          aria-label="メニューを開く"
+          aria-controls="site-navigation"
+          aria-expanded="false"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
 
-          <!-- ナビゲーション -->
-          <nav
-            id="site-navigation"
-            class="site-nav"
-            aria-label="メインナビゲーション"
-          >
-            <ul>
-              <li>
-                <a href="#top" class="is-current"> TOP </a>
-              </li>
+        <!-- ナビゲーション -->
+        <nav
+          id="site-navigation"
+          class="site-nav"
+          aria-label="メインナビゲーション"
+        >
+          <ul>
+            <li>
+              <a href="#top" class="is-current"> TOP </a>
+            </li>
 
-              <li>
-                <a href="#skills"> SKILLS </a>
-              </li>
+            <li>
+              <a href="#works"> WORKS </a>
+            </li>
 
-              <li>
-                <a href="#about"> ABOUT </a>
-              </li>
+            <li>
+              <a href="#skills"> SKILLS </a>
+            </li>
 
-              <li>
-                <a href="#works"> WORKS </a>
-              </li>
+            <li>
+              <a href="#about"> ABOUT </a>
+            </li>
 
-              <li>
-                <a href="#contact"> CONTACT </a>
-              </li>
-            </ul>
-          </nav>
-        </div>
-      </header>
+            <li>
+              <a href="#contact"> CONTACT </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-      <!-- =====================================
+    <!-- =====================================
      TOP / ファーストビュー
 ===================================== -->
-
+    <main>
       <section id="top" class="top-hero">
         <!-- 背景画像 -->
         <div class="top-hero-visual" aria-hidden="true">
@@ -169,7 +163,7 @@
         </div>
 
         <!-- スクロール案内 -->
-        <a href="#skills" class="top-scroll" aria-label="SKILLSへ移動">
+        <a href="#works" class="top-scroll" aria-label="制作実績へ移動">
           <img src="image/mouse.png" alt="" class="top-scroll-icon" />
 
           <span>SCROLL</span>
@@ -199,7 +193,7 @@
               <div class="portfolio-work-image">
                 <img
                   src="image/portfolio_skills.png"
-                  alt="ToDoリストアプリのスクリーンショット"
+                  alt="ポートフォリオサイトのスキル紹介画面"
                   loading="lazy"
                 />
               </div>
@@ -217,9 +211,10 @@
                 <ul class="portfolio-work-tags">
                   <li>HTML</li>
                   <li>CSS</li>
+                  <li>JavaScript</li>
+                  <li>jQuery</li>
                   <li>レスポンシブ</li>
                 </ul>
-
                 <!-- 詳細情報 -->
                 <div class="portfolio-work-details">
                   <!-- 制作概要 -->
@@ -269,10 +264,15 @@
                       <li>情報が伝わりやすいシンプルな構成</li>
                       <li>Flexbox・Gridを使用したレイアウト</li>
                       <li>PC・スマートフォンへのレスポンシブ対応</li>
+                      <li>
+                        JavaScript・jQueryを活用したハンバーガーメニューの実装
+                      </li>
+                      <li>
+                        ARIA属性やキーボード操作によるアクセシビリティへの配慮
+                      </li>
                     </ul>
                   </div>
                 </div>
-
                 <!-- リンク -->
                 <div class="portfolio-work-links">
                   <a href="#top" class="portfolio-work-button primary">
@@ -340,8 +340,7 @@
                     </div>
 
                     <p>
-                      タスクの追加・完了・削除・保存を
-                      目指したToDoリストアプリです。
+                      タスクの追加・編集・完了・削除・保存機能を実装したToDoリストアプリです。
                     </p>
                   </div>
 
@@ -510,12 +509,12 @@
                   <div class="portfolio-skill-info">
                     <div class="portfolio-skill-top">
                       <h4>jQuery</h4>
-                      <span class="portfolio-badge badge-learning">
-                        学習中
+                      <span class="portfolio-badge badge-personal">
+                        自主制作
                       </span>
                     </div>
 
-                    <p>基礎知識の習得</p>
+                    <p>イベント処理・メニューの開閉</p>
                   </div>
                 </li>
               </ul>
@@ -828,7 +827,7 @@
             <p>ポートフォリオをご覧いただき、ありがとうございます。</p>
 
             <p>
-              お仕事のご相談・ご依頼など、<br class="contact-sp-break" />
+              採用に関するご連絡や、お仕事のご相談・ご依頼など、<br />
               お気軽にお問い合わせください。
             </p>
           </div>
@@ -902,9 +901,9 @@
           <nav class="footer-nav" aria-label="フッターナビゲーション">
             <ul>
               <li><a href="#top">TOP</a></li>
+              <li><a href="#works">WORKS</a></li>
               <li><a href="#skills">SKILLS</a></li>
               <li><a href="#about">ABOUT</a></li>
-              <li><a href="#works">WORKS</a></li>
               <li><a href="#contact">CONTACT</a></li>
             </ul>
           </nav>
