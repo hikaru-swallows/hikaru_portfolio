@@ -9,6 +9,17 @@ Webサイト制作・CMS運用の実務経験を活かし、情報の分かり�
 
 https://hikaru-swallows.github.io/hikaru_portfolio/
 
+## サイトイメージ
+![ポートフォリオサイトのTOP画面](screenshots/portfolio-preview.png)
+
+### モバイル版
+
+![モバイル版の測定結果](screenshots/pagespeed-mobile.png)
+
+### デスクトップ版
+
+![デスクトップ版の測定結果](screenshots/pagespeed-desktop.png)
+
 ## 制作概要
 
 採用担当者が短時間で経歴やスキル、制作実績を把握できるよう、シンプルで視認性の高いサイトを制作しました。
@@ -113,16 +124,6 @@ hikaru_portfolio/
 ├── image/
 └── README.md
 ```
-## サイトイメージ
-![ポートフォリオサイトのTOP画面](screenshots/portfolio-preview.png)
-
-### モバイル版
-
-![モバイル版の測定結果](screenshots/pagespeed-mobile.png)
-
-### デスクトップ版
-
-![デスクトップ版の測定結果](screenshots/pagespeed-desktop.png)
 
 ## 制作期間
 
