@@ -645,9 +645,9 @@ img {
     color 0.3s;
 }
 .portfolio-work-button.primary {
-  background: var(--color-accent);
+  background: #217c87;
   color: #fff;
-  border: 1px solid var(--color-accent);
+  border: 1px solid #217c87;
 }
 a.portfolio-work-button.primary:hover {
   background: #216575;
