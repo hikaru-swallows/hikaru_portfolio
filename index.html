@@ -249,7 +249,7 @@
                       <h4>制作期間</h4>
                     </div>
 
-                    <p>制作中</p>
+                    <p>約8日</p>
                   </div>
 
                   <!-- 工夫したポイント -->
@@ -277,15 +277,20 @@
                     サイトを見る ↗
                   </a>
 
-                  <span class="portfolio-work-button secondary is-pending">
+                  <a
+                    href="https://github.com/hikaru-swallows/hikaru_portfolio"
+                    class="portfolio-work-button secondary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     <img
                       src="image/icon/github.png"
                       alt=""
                       class="work-github-icon"
                     />
 
-                    ソースコード（準備中）
-                  </span>
+                    ソースコードを見る ↗
+                  </a>
                 </div>
               </div>
             </article>
@@ -381,15 +386,20 @@
                   >
                     アプリを見る ↗
                   </a>
-                  <span class="portfolio-work-button secondary is-pending">
+                  <a
+                    href="https://github.com/hikaru-swallows/todo-app"
+                    class="portfolio-work-button secondary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     <img
                       src="image/icon/github.png"
                       alt=""
                       class="work-github-icon"
                     />
 
-                    ソースコード（準備中）
-                  </span>
+                    ソースコードを見る ↗
+                  </a>
                 </div>
               </div>
             </article>
@@ -784,81 +794,139 @@
         </div>
       </section>
 
-      <!-- =====================
-             CONTACT
-        ===================== -->
+      <!-- =====================================
+     CONTACT / お問い合わせ
+===================================== -->
+
       <section id="contact" class="portfolio-contact">
         <div class="container">
-          <!-- セクションタイトル -->
-          <div class="portfolio-heading">
-            <h2>お問い合わせ</h2>
+          <!-- 見出し -->
+
+          <div class="contact-heading">
+            <img src="image/mail.png" alt="" class="contact-heading-icon" />
+
+            <div class="contact-title-wrap">
+              <h2>CONTACT</h2>
+
+              <img
+                src="image/contact_leaf.png"
+                alt=""
+                class="contact-leaf"
+                aria-hidden="true"
+              />
+            </div>
+
+            <span class="contact-heading-line"></span>
+            <p>お問い合わせ</p>
           </div>
 
-          <p class="contact-text">
-            お仕事のご相談やお問い合わせは、<br />
-            以下のメールアドレスからお願いいたします。
-          </p>
+          <!-- 説明文 -->
 
-          <a href="mailto:example@example.com" class="button"> Contact Me </a>
+          <div class="contact-message">
+            <p>ポートフォリオをご覧いただき、ありがとうございます。</p>
+
+            <p>
+              お仕事のご相談・ご依頼など、<br class="contact-sp-break" />
+              お気軽にお問い合わせください。
+            </p>
+          </div>
+
+          <!-- お問い合わせボタン -->
+
+          <div class="contact-buttons">
+            <!-- メール -->
+
+            <a
+              href="https://forms.gle/ijLjeaPpU6YoaXKh9"
+              class="contact-button contact-button-mail"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="image/mail_white.png"
+                alt=""
+                class="contact-button-icon"
+              />
+
+              <span>お問い合わせフォーム</span>
+
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <!-- GitHub -->
+
+            <a
+              href="https://github.com/hikaru-swallows"
+              class="contact-button contact-button-github"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="image/icon/github.png"
+                alt=""
+                class="contact-button-icon"
+              />
+
+              <span>GitHubでコードを見る</span>
+
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
         </div>
+
+        <!-- 下部の波模様 -->
+
+        <div class="contact-wave" aria-hidden="true"></div>
       </section>
     </main>
 
-    <!-- =========================
-         FOOTER
-    ========================= -->
-    <footer class="footer">
-      <p>&copy; 2026 Hikaru Portfolio</p>
+    <!-- =====================================
+     FOOTER / フッター
+===================================== -->
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-main">
+          <!-- ロゴ -->
+
+          <a href="#top" class="footer-logo">
+            <img src="image/leaf.png" alt="" class="footer-logo-image" />
+
+            <span>Hikaru Portfolio</span>
+          </a>
+
+          <!-- ナビゲーション -->
+
+          <nav class="footer-nav" aria-label="フッターナビゲーション">
+            <ul>
+              <li><a href="#top">TOP</a></li>
+              <li><a href="#skills">SKILLS</a></li>
+              <li><a href="#about">ABOUT</a></li>
+              <li><a href="#works">WORKS</a></li>
+              <li><a href="#contact">CONTACT</a></li>
+            </ul>
+          </nav>
+
+          <!-- SNS -->
+
+          <div class="footer-social">
+            <a
+              href="https://github.com/hikaru-swallows"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHubを開く（新しいタブ）"
+            >
+              <img src="image/icon/github.png" alt="" />
+            </a>
+          </div>
+        </div>
+
+        <!-- コピーライト -->
+
+        <div class="footer-bottom">
+          <p>© 2026 Hikaru Portfolio. All rights reserved.</p>
+        </div>
+      </div>
     </footer>
-    <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        const menuButton = document.querySelector(".site-menu-toggle");
-        const navigation = document.querySelector(".site-nav");
-
-        if (!menuButton || !navigation) return;
-
-        // メニューを閉じる
-        function closeMenu() {
-          menuButton.classList.remove("is-open");
-          navigation.classList.remove("is-open");
-
-          menuButton.setAttribute("aria-expanded", "false");
-          menuButton.setAttribute("aria-label", "メニューを開く");
-        }
-
-        // メニューボタンをクリック
-        menuButton.addEventListener("click", function () {
-          const isOpen = navigation.classList.toggle("is-open");
-
-          menuButton.classList.toggle("is-open", isOpen);
-
-          menuButton.setAttribute("aria-expanded", String(isOpen));
-
-          menuButton.setAttribute(
-            "aria-label",
-            isOpen ? "メニューを閉じる" : "メニューを開く",
-          );
-        });
-
-        // メニューのリンクをクリックしたら閉じる
-        navigation.querySelectorAll("a").forEach(function (link) {
-          link.addEventListener("click", closeMenu);
-        });
-
-        // Escキーでも閉じられるようにする
-        document.addEventListener("keydown", function (event) {
-          if (event.key === "Escape") {
-            closeMenu();
-          }
-        });
-
-        // PC・タブレット表示に戻ったら状態をリセット
-        window.addEventListener("resize", function () {
-          if (window.innerWidth > 600) {
-            closeMenu();
-          }
-        });
-      });
-    </script>
   </body>
 </html>
